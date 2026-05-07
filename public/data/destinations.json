@@ -1,0 +1,1242 @@
+[
+  {
+    "id": "dest-1",
+    "year": "2025",
+    "heroImg": "https://images.unsplash.com/photo-1528360983277-13d401cdc186?w=800&auto=format&fit=crop&q=80",
+    "flag": "🇯🇵",
+    "countryName": "Japan",
+    "tagline": "Land of the Rising Sun · Ancient Silence & Neon Blaze",
+    "badges": [
+      {
+        "text": "Oct–Nov",
+        "className": "badge gold"
+      },
+      {
+        "text": "★★★★★",
+        "className": "badge green"
+      }
+    ],
+    "meta": [
+      {
+        "label": "Currency",
+        "val": "¥ JPY"
+      },
+      {
+        "label": "Language",
+        "val": "Japanese"
+      },
+      {
+        "label": "Best Season",
+        "val": "Oct–Nov"
+      },
+      {
+        "label": "Visa",
+        "val": "Sticker Visa"
+      },
+      {
+        "label": "Safety",
+        "val": "Excellent"
+      },
+      {
+        "label": "Cost Level",
+        "val": "Mid-High"
+      }
+    ],
+    "contentHtml": "\n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">🌟</span> Japan — In Extreme Detail\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <h3 class=\"content-h3\">Key Highlights</h3>\n        <ul class=\"content-list\">\n          <li>Tokyo (Shibuya, Akihabara)</li><li>Kyoto (1,000 Torii Gates)</li><li>Osaka (Dotonbori food)</li><li>Mt. Fuji & Hakone</li>\n        </ul>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">🍖</span> Japan Food — A Religion\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"food-tags\">\n          <span class=\"food-tag\">Sushi</span><span class=\"food-tag\">Ramen</span><span class=\"food-tag\">Wagyu Beef</span><span class=\"food-tag\">Matcha Everything</span>\n        </div>\n        <p class=\"content-p\">Discover the unique flavors that define Japan. From street food to fine dining, the culinary scene here is a journey of its own.</p>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">💰</span> Complete Budget Guide — Japan\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"airport-board\">\n          <div class=\"airport-row\"><span>Category</span><span>Estimate</span></div>\n          <div class=\"airport-row\"><span>Flight from India</span><span>₹60k-85k</span></div>\n          <div class=\"airport-row\"><span>Daily Budget</span><span>₹8k-12k</span></div>\n        </div>\n        <p class=\"content-p\"><strong>Note:</strong> JR Pass is essential for long-distance travel.</p>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">⚠️</span> Safety Guide & Cultural Tips\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"tip-box\">\n          <p>Extremely safe. Bow when greeting. Silence on public transport is expected.</p>\n        </div>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">💚</span> Why Japan Will Change You\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          <p class=\"content-p\">A perfect harmony of ancient tradition and futuristic technology. It will redefine your standards of service and order.</p>\n        </div>\n      </div>\n    </div>\n  ",
+    "image": "https://images.unsplash.com/photo-1528360983277-13d401cdc186?w=400&auto=format&fit=crop&q=70"
+  },
+  {
+    "id": "dest-2",
+    "year": "2025",
+    "heroImg": "https://images.unsplash.com/photo-1552832230-c0197dd311b5?w=800&auto=format&fit=crop&q=80",
+    "flag": "🇮🇹",
+    "countryName": "Italy",
+    "tagline": "La Dolce Vita · Art, Ruins & the World's Greatest Cuisine",
+    "badges": [
+      {
+        "text": "Apr–Jun, Sep–Nov",
+        "className": "badge gold"
+      },
+      {
+        "text": "★★★★★",
+        "className": "badge green"
+      }
+    ],
+    "meta": [
+      {
+        "label": "Currency",
+        "val": "€ Euro"
+      },
+      {
+        "label": "Language",
+        "val": "Italian"
+      },
+      {
+        "label": "Best Season",
+        "val": "Apr–Jun"
+      },
+      {
+        "label": "Visa",
+        "val": "Schengen"
+      },
+      {
+        "label": "Safety",
+        "val": "Very Good"
+      },
+      {
+        "label": "Cost Level",
+        "val": "Mid-High"
+      }
+    ],
+    "contentHtml": "\n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">🌟</span> Italy — In Extreme Detail\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <h3 class=\"content-h3\">Key Highlights</h3>\n        <ul class=\"content-list\">\n          <li>Rome (Colosseum)</li><li>Florence (Art)</li><li>Venice (Canals)</li><li>Amalfi Coast</li>\n        </ul>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">🍖</span> Italy Food — A Religion\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"food-tags\">\n          <span class=\"food-tag\">Pasta Carbonara</span><span class=\"food-tag\">Neapolitan Pizza</span><span class=\"food-tag\">Gelato</span><span class=\"food-tag\">Aperol Spritz</span>\n        </div>\n        <p class=\"content-p\">Discover the unique flavors that define Italy. From street food to fine dining, the culinary scene here is a journey of its own.</p>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">💰</span> Complete Budget Guide — Italy\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"airport-board\">\n          <div class=\"airport-row\"><span>Category</span><span>Estimate</span></div>\n          <div class=\"airport-row\"><span>Flight from India</span><span>₹55k-75k</span></div>\n          <div class=\"airport-row\"><span>Daily Budget</span><span>₹10k-15k</span></div>\n        </div>\n        <p class=\"content-p\"><strong>Note:</strong> Use trains between cities; book 'Frecciarossa' in advance.</p>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">⚠️</span> Safety Guide & Cultural Tips\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"tip-box\">\n          <p>Safe, but watch for pickpockets in crowded tourist spots like Rome/Milan.</p>\n        </div>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">💚</span> Why Italy Will Change You\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          <p class=\"content-p\">The birthplace of the Renaissance. It will teach you the art of 'Dolce Vita' — the sweet life.</p>\n        </div>\n      </div>\n    </div>\n  ",
+    "image": "https://images.unsplash.com/photo-1526392060635-9d6019884377?w=400&auto=format&fit=crop&q=70"
+  },
+  {
+    "id": "dest-3",
+    "year": "2026",
+    "heroImg": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800&auto=format&fit=crop&q=80",
+    "flag": "🇹🇭",
+    "countryName": "Thailand",
+    "tagline": "Land of Smiles · Temples, Jungles & Street Food",
+    "badges": [
+      {
+        "text": "Nov–Feb",
+        "className": "badge gold"
+      },
+      {
+        "text": "Budget Friendly",
+        "className": "badge green"
+      }
+    ],
+    "meta": [
+      {
+        "label": "Currency",
+        "val": "฿ THB"
+      },
+      {
+        "label": "Language",
+        "val": "Thai"
+      },
+      {
+        "label": "Best Season",
+        "val": "Nov–Feb"
+      },
+      {
+        "label": "Visa",
+        "val": "Visa-Free 30 days"
+      },
+      {
+        "label": "Safety",
+        "val": "Good"
+      },
+      {
+        "label": "Cost Level",
+        "val": "Budget–Mid"
+      }
+    ],
+    "contentHtml": "\n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">🌟</span> Thailand — In Extreme Detail\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <h3 class=\"content-h3\">Key Highlights</h3>\n        <ul class=\"content-list\">\n          <li>Bangkok Temples</li><li>Chiang Mai Mountains</li><li>Phuket Beaches</li><li>Hoi An Old Town</li>\n        </ul>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">🍖</span> Thailand Food — A Religion\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"food-tags\">\n          <span class=\"food-tag\">Pad Thai</span><span class=\"food-tag\">Tom Yum</span><span class=\"food-tag\">Mango Sticky Rice</span><span class=\"food-tag\">Green Curry</span>\n        </div>\n        <p class=\"content-p\">Discover the unique flavors that define Thailand. From street food to fine dining, the culinary scene here is a journey of its own.</p>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">💰</span> Complete Budget Guide — Thailand\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"airport-board\">\n          <div class=\"airport-row\"><span>Category</span><span>Estimate</span></div>\n          <div class=\"airport-row\"><span>Flight from India</span><span>₹18k-32k</span></div>\n          <div class=\"airport-row\"><span>Daily Budget</span><span>₹3k-6k</span></div>\n        </div>\n        <p class=\"content-p\"><strong>Note:</strong> Excellent value for money. Grab app is great for transport.</p>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">⚠️</span> Safety Guide & Cultural Tips\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"tip-box\">\n          <p>Very safe. Be respectful in temples and never speak ill of the monarchy.</p>\n        </div>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">💚</span> Why Thailand Will Change You\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          <p class=\"content-p\">The Land of Smiles. It's the ultimate introduction to the chaos and beauty of SE Asia.</p>\n        </div>\n      </div>\n    </div>\n  ",
+    "image": "https://images.unsplash.com/photo-1552832230-c0197dd311b5?w=400&auto=format&fit=crop&q=70"
+  },
+  {
+    "id": "dest-4",
+    "year": "2026",
+    "heroImg": "https://images.unsplash.com/photo-1483729558449-99ef09a8c325?w=800&auto=format&fit=crop&q=80",
+    "flag": "🇧🇷",
+    "countryName": "Brazil",
+    "tagline": "A Continent Within a Country · Rio, Amazon & Pure Life Force",
+    "badges": [
+      {
+        "text": "Jul–Sep",
+        "className": "badge"
+      },
+      {
+        "text": "★★★★★ EPIC",
+        "className": "badge gold"
+      }
+    ],
+    "meta": [
+      {
+        "label": "Currency",
+        "val": "R$ BRL"
+      },
+      {
+        "label": "Language",
+        "val": "Portuguese"
+      },
+      {
+        "label": "Best Season",
+        "val": "Jun–Sep"
+      },
+      {
+        "label": "Visa",
+        "val": "e-Visa Required"
+      },
+      {
+        "label": "Size",
+        "val": "World's 5th Largest"
+      },
+      {
+        "label": "Cost Level",
+        "val": "Mid (for Indians)"
+      }
+    ],
+    "contentHtml": "\n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">🌴</span> Rio de Janeiro — In Extreme Detail\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n          <h3 class=\"content-h3\">Iconic Experiences</h3>\n          <ul class=\"content-list\">\n            <li><strong>Cristo Redentor (Christ the Redeemer)</strong> — take the cogwheel train at 7am for near-empty experience; arms-wide view of the entire city is genuinely breathtaking</li>\n            <li><strong>Pão de Açúcar (Sugarloaf Mountain)</strong> — cable car at sunset; Guanabara Bay turns gold below you</li>\n            <li><strong>Ipanema & Leblon beaches</strong> — the world's most beautiful urban beaches; watch the carioca social scene unfold; futevolei (volleyball-football hybrid) is played daily</li>\n            <li><strong>Copacabana New Year's Eve</strong> — 2+ million people, all white outfits, fireworks over the sea; if visiting in December, this is life-changing</li>\n            <li><strong>Lapa neighbourhood at night</strong> — heart of Rio's samba club scene; Carioca da Gema is the legendary bar</li>\n            <li><strong>Escadaria Selarón</strong> — the mosaic staircase built by Chilean artist Jorge Selarón over 23 years; a labyrinth of tiles from 60 countries</li>\n            <li><strong>Maracanã Stadium</strong> — attend a Flamengo vs Fluminense derby; the atmosphere is unlike any sporting event on earth</li>\n          </ul>\n          <h3 class=\"content-h3\">Favela Experiences (With Responsible Local Guide)</h3>\n          <ul class=\"content-list\">\n            <li><strong>Vidigal Favela</strong> — one of the safest for visitors; incredible views, local bars, growing arts scene</li>\n            <li><strong>Rocinha</strong> — Latin America's largest favela; guided walking tour reveals urban innovation and community resilience; always use verified local guide, never solo</li>\n            <li><strong>Favela cooking workshops</strong> — learn to cook feijoada and moqueca in a community kitchen</li>\n          </ul>\n          <h3 class=\"content-h3\">Hidden Rio</h3>\n          <ul class=\"content-list\">\n            <li><strong>Pedra do Telégrafo hike</strong> — social media famous cliff with optical illusion \"hanging\" photos</li>\n            <li><strong>Tijuca National Forest</strong> — urban rainforest inside the city, waterfalls, hiking, toucans</li>\n            <li><strong>Ilha Grande</strong> — 2hrs by ferry, zero cars, pristine jungle and beaches, bioluminescent bay at night</li>\n            <li><strong>Niterói Contemporary Art Museum</strong> — Oscar Niemeyer's flying saucer, best Rio skyline view</li>\n          </ul>\n        \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">🌿</span> Amazon Rainforest Experience\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n          <h3 class=\"content-h3\">Manaus — Gateway to the Amazon</h3>\n          <ul class=\"content-list\">\n            <li><strong>Meeting of the Waters</strong> — where the black Rio Negro meets the sandy-coloured Solimões; they flow side by side for 6km without mixing. Unmissable boat trip.</li>\n            <li><strong>Amazon Jungle Lodge</strong> — stay 2–3 nights deep in the forest; night canoe rides to spot caimans' eyes glowing in torchlight; sunrise bird-watching with howler monkeys overhead</li>\n            <li><strong>Pink River Dolphin spotting</strong> — boto dolphins are found only in the Amazon; swim with them in specific safe areas</li>\n            <li><strong>Piranha fishing</strong> — hand-line fishing for piranhas with local guides; then eat them for dinner (surprisingly good)</li>\n            <li><strong>Indigenous community visits</strong> — spend time with Dessana or Tukano communities; learn plant medicine, blow-dart technique, hammock weaving</li>\n            <li><strong>Jungle survival skills</strong> — learn to identify edible plants, make fire, navigate by stars with Amazon trackers</li>\n            <li><strong>Amazon Opera House (Teatro Amazonas)</strong> — extraordinary baroque opera house built during the rubber boom, surrounded by jungle — one of the world's most surreal cultural sites</li>\n          </ul>\n          <div class=\"tip-box\">\n            <div class=\"tip-box-label\">🌿 Amazon Essentials</div>\n            <p>Bring: DEET mosquito repellent (strongest available), malaria prophylaxis (consult doctor 4 weeks before), waterproof everything, long sleeves for evenings. Best lodges: Amazon Tupé Lodge, Posada Amazonas. Book 3+ months ahead.</p>\n          </div>\n        \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">💧</span> Iguazu Falls — Nature's Greatest Show\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n          <ul class=\"content-list\">\n            <li><strong>Devil's Throat (Garganta del Diablo)</strong> — the most powerful section; 80m tall, U-shaped canyon of 14 falls; the roar is heard from 2km away, mist drenches you 500m away</li>\n            <li><strong>Visit both Brazilian and Argentine sides</strong> — very different perspectives; Brazilian side: panoramic cinema-screen view; Argentine side: walkways INTO the falls</li>\n            <li><strong>Helicopter flight over the falls at sunrise</strong> (Argentine side, ₹8,000–₹12,000) — aerial perspective is completely different from ground level</li>\n            <li><strong>Zodiac boat ride to the base of falls</strong> — you will get completely soaked; pack a waterproof bag for phone/camera</li>\n            <li><strong>Macuco Safari (boat + jungle walk)</strong> — multi-activity combination tour</li>\n            <li><strong>Stay inside the national park at Belmond Hotel das Cataratas</strong> — only hotel within the park, access to falls after closing time when tourists have left</li>\n          </ul>\n          <blockquote class=\"travel-quote\" style=\"font-size:16px; margin-top:20px;\">\n            \"Eleanor Roosevelt, upon seeing Iguazu for the first time, reportedly said 'Poor Niagara.' It has four times the width and two to three times the height of Niagara Falls. No description, photograph, or video prepares you for the actual scale.\"\n          </blockquote>\n        \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">🥁</span> Salvador, Carnival & Brazilian Culture\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n          <h3 class=\"content-h3\">Salvador da Bahia — Brazil's African Heart</h3>\n          <ul class=\"content-list\">\n            <li><strong>Pelourinho</strong> — UNESCO-listed colonial old town; cobblestone streets, pastel buildings, Candomblé religious ceremonies happen openly in the streets</li>\n            <li><strong>Candomblé ceremony</strong> — Afro-Brazilian spiritual ritual with drumming and trance dancing; visitors may attend public ceremonies with respect</li>\n            <li><strong>Capoeira on the street</strong> — watch and join free classes in Pelourinho; the martial art was disguised as dance by enslaved Africans</li>\n            <li><strong>Mercado Modelo</strong> — local handicraft market and acarajé</li>\n            <li><strong>Olodum drumming school</strong> — the legendary drum group; attend a rehearsal session</li>\n          </ul>\n          <h3 class=\"content-h3\">Rio Carnival</h3>\n          <ul class=\"content-list\">\n            <li><strong>Sambadrome parades</strong> — 80,000-person stadium, samba schools compete with 4,000+ dancers per school; tickets ₹2,000–₹30,000</li>\n            <li><strong>Blocos (street parties)</strong> — free, open-air carnival parties; Banda de Ipanema draws 500,000 people</li>\n            <li><strong>Baile de Gala</strong> — formal costume carnival ball at Copacabana Palace (₹15k–₹60k)</li>\n          </ul>\n          <h3 class=\"content-h3\">More Hidden Brazil</h3>\n          <ul class=\"content-list\">\n            <li><strong>Lençóis Maranhenses</strong> — white sand dunes with turquoise freshwater lagoons; visit June–Sept</li>\n            <li><strong>Pantanal</strong> — world's largest tropical wetland; guaranteed jaguar sightings with good guides</li>\n            <li><strong>Florianópolis</strong> — the \"Magic Island\" with 42 beaches and surf culture</li>\n            <li><strong>Chapada Diamantina</strong> — secret national park with waterfalls and ancient caves</li>\n          </ul>\n        \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">🍖</span> Brazilian Food — A Religion\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n          <div class=\"food-tags\">\n            <span class=\"food-tag\">Feijoada</span><span class=\"food-tag\">Churrasco</span><span class=\"food-tag\">Pão de Queijo</span>\n            <span class=\"food-tag\">Açaí Bowl</span><span class=\"food-tag\">Moqueca</span><span class=\"food-tag\">Acarajé</span>\n            <span class=\"food-tag\">Coxinha</span><span class=\"food-tag\">Brigadeiro</span><span class=\"food-tag\">Caipirinha</span>\n          </div>\n          <h3 class=\"content-h3\">Essential Eating Experiences</h3>\n          <ul class=\"content-list\">\n            <li><strong>Feijoada</strong> — National dish; black bean and pork stew; best at Bar do Mineiro (Santa Teresa)</li>\n            <li><strong>Rodízio Churrasco</strong> — All-you-can-eat meat carnival; Fogo de Chão is the gold standard</li>\n            <li><strong>Açaí na tigela</strong> — Frozen berry bowl topped with granola; a Rio breakfast ritual</li>\n            <li><strong>Pão de Queijo</strong> — Warm cheese bread from cassava flour; sold everywhere</li>\n          </ul>\n          <div class=\"tip-box\">\n            <div class=\"tip-box-label\">☕ Coffee Culture</div>\n            <p>Cafézinho — thick, sweet black espresso — is offered everywhere: shops, offices, homes. Always accept as a social gesture.</p>\n          </div>\n        \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">💰</span> Complete Budget Guide — Brazil\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n          <div class=\"airport-board\">\n            <div class=\"airport-row\"><span>Flight</span><span>Mumbai to SP/Rio</span><span>₹65k–1.1L</span></div>\n            <div class=\"airport-row\"><span>Hostel</span><span>Dorm in Ipanema</span><span>₹800–1.8k</span></div>\n            <div class=\"airport-row\"><span>Mid-Range</span><span>3-star near beach</span><span>₹4k–9k</span></div>\n            <div class=\"airport-row\"><span>Luxury</span><span>Copacabana Palace</span><span>₹15k–80k</span></div>\n          </div>\n          <p class=\"content-p\"><strong>Transport:</strong> Uber is much safer than taxis. Internal flights (Azul/LATAM) are ₹2k–₹8k.</p>\n          <div class=\"tip-box\">\n            <div class=\"tip-box-label\">💡 Money Saving Tips</div>\n            <p>Eat at Kilo restaurants (pay by weight) — fresh hot buffet from ₹400–₹700 for a full meal.</p>\n          </div>\n        \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">⚠️</span> Safety Guide & Cultural Tips\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n          <div class=\"warn-box\">\n            <p><strong>Safety in Brazil:</strong> Use Uber exclusively. Don't walk with your phone out. Carry a \"dummy wallet\". Avoid jewelry in Centro at night. Beach safety: leave bags behind or use lockers.</p>\n          </div>\n          <h3 class=\"content-h3\">Cultural Etiquette</h3>\n          <ul class=\"content-list\">\n            <li>Hugs and cheek kisses are standard greetings.</li>\n            <li>Personal space is closer than in India.</li>\n            <li>Football is religion — respect people's teams.</li>\n          </ul>\n        \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">💚</span> Why Brazil Will Change You\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n          <p class=\"content-p\">Brazil operates on a different energy frequency. It is not merely a country but a force of nature. The Brazilians have a word — <em>ginga</em> — a philosophy of joyful adaptation.</p>\n          <p class=\"content-p\">To stand at the base of Iguazu or hear the Amazon exhale at 3am is to remember we are guests here. Brazil will break your heart with its inequality but give you back a sense that life is a festival.</p>\n        \n        </div>\n      </div>\n    </div>\n  ",
+    "image": "https://images.unsplash.com/photo-1518639192441-8fce0a366e2e?w=900&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": "dest-5",
+    "year": "2027",
+    "heroImg": "https://images.unsplash.com/photo-1557750255-c76072a7aad1?w=800&auto=format&fit=crop&q=80",
+    "flag": "🇻🇳",
+    "countryName": "Vietnam",
+    "tagline": "A Country Alive with Scooters, Soup & Thousand-Year Stories",
+    "badges": [
+      {
+        "text": "Nov–Apr",
+        "className": "badge gold"
+      },
+      {
+        "text": "Best Value Asia",
+        "className": "badge green"
+      }
+    ],
+    "meta": [
+      {
+        "label": "Currency",
+        "val": "₫ VND"
+      },
+      {
+        "label": "Language",
+        "val": "Vietnamese"
+      },
+      {
+        "label": "Visa",
+        "val": "e-Visa 90 days"
+      },
+      {
+        "label": "Best Time",
+        "val": "Nov–Apr (south)"
+      },
+      {
+        "label": "Safety",
+        "val": "Very Good"
+      },
+      {
+        "label": "Cost",
+        "val": "Budget Friendly"
+      }
+    ],
+    "contentHtml": "\n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">🌟</span> Vietnam — In Extreme Detail\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <h3 class=\"content-h3\">Key Highlights</h3>\n        <ul class=\"content-list\">\n          <li>Ha Long Bay</li><li>Hoi An Old Town</li><li>Sapa Rice Fields</li><li>Cu Chi Tunnels</li>\n        </ul>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">🍖</span> Vietnam Food — A Religion\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"food-tags\">\n          <span class=\"food-tag\">Pho</span><span class=\"food-tag\">Banh Mi</span><span class=\"food-tag\">Egg Coffee</span><span class=\"food-tag\">Bun Cha</span>\n        </div>\n        <p class=\"content-p\">Discover the unique flavors that define Vietnam. From street food to fine dining, the culinary scene here is a journey of its own.</p>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">💰</span> Complete Budget Guide — Vietnam\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"airport-board\">\n          <div class=\"airport-row\"><span>Category</span><span>Estimate</span></div>\n          <div class=\"airport-row\"><span>Flight from India</span><span>₹25k-40k</span></div>\n          <div class=\"airport-row\"><span>Daily Budget</span><span>₹2k-4k</span></div>\n        </div>\n        <p class=\"content-p\"><strong>Note:</strong> Use Grab for bike taxis in cities; it's cheap and efficient.</p>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">⚠️</span> Safety Guide & Cultural Tips\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"tip-box\">\n          <p>Safe. Cross the road slowly and steadily; motorbikes will move around you.</p>\n        </div>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">💚</span> Why Vietnam Will Change You\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          <p class=\"content-p\">Breathtaking landscapes and a culture that celebrates life in the streets.</p>\n        </div>\n      </div>\n    </div>\n  ",
+    "image": "https://source.unsplash.com/800x600/?Vietnamrevisit"
+  },
+  {
+    "id": "dest-6",
+    "year": "2027",
+    "heroImg": "https://images.unsplash.com/photo-1526392060635-9d6019884377?w=800&auto=format&fit=crop&q=80",
+    "flag": "🇵🇪",
+    "countryName": "Peru",
+    "tagline": "Lost Cities in the Clouds · Where the Inca Empire Still Breathes",
+    "badges": [
+      {
+        "text": "May–Sep",
+        "className": "badge gold"
+      },
+      {
+        "text": "HIGH ALTITUDE",
+        "className": "badge"
+      }
+    ],
+    "meta": [
+      {
+        "label": "Currency",
+        "val": "S/. Sol"
+      },
+      {
+        "label": "Language",
+        "val": "Spanish / Quechua"
+      },
+      {
+        "label": "Best Season",
+        "val": "May–Sep (dry)"
+      },
+      {
+        "label": "Altitude",
+        "val": "Cusco: 3,400m"
+      },
+      {
+        "label": "Safety",
+        "val": "Good (tourist areas)"
+      },
+      {
+        "label": "Cost",
+        "val": "Mid-Range"
+      }
+    ],
+    "contentHtml": "\n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">🌟</span> Peru — In Extreme Detail\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <h3 class=\"content-h3\">Key Highlights</h3>\n        <ul class=\"content-list\">\n          <li>Top landmarks in Peru</li><li>Local cultural experiences</li><li>Hidden gems and nature</li>\n        </ul>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">🍖</span> Peru Food — A Religion\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"food-tags\">\n          <span class=\"food-tag\">Authentic Peru cuisine</span><span class=\"food-tag\">Must-try street food</span><span class=\"food-tag\">Traditional drinks</span>\n        </div>\n        <p class=\"content-p\">Discover the unique flavors that define Peru. From street food to fine dining, the culinary scene here is a journey of its own.</p>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">💰</span> Complete Budget Guide — Peru\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"airport-board\">\n          <div class=\"airport-row\"><span>Category</span><span>Estimate</span></div>\n          <div class=\"airport-row\"><span>Flight from India</span><span>₹40k-90k</span></div>\n          <div class=\"airport-row\"><span>Daily Budget</span><span>₹5k-10k</span></div>\n        </div>\n        <p class=\"content-p\"><strong>Note:</strong> Check seasonal flight deals for best value.</p>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">⚠️</span> Safety Guide & Cultural Tips\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"tip-box\">\n          <p>Generally safe. Follow local advice and respect traditions in Peru.</p>\n        </div>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">💚</span> Why Peru Will Change You\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          <p class=\"content-p\">Peru offers a unique perspective on life that will broaden your horizons.</p>\n        </div>\n      </div>\n    </div>\n  ",
+    "image": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=400&auto=format&fit=crop&q=70"
+  },
+  {
+    "id": "dest-7",
+    "year": "2028",
+    "heroImg": "https://images.unsplash.com/photo-1541432901042-2d8bd64b4a9b?w=800&auto=format&fit=crop&q=80",
+    "flag": "🇹🇷",
+    "countryName": "Turkey",
+    "tagline": "Where East Meets West for 2,000 Years",
+    "badges": [
+      {
+        "text": "Apr–Jun, Sep–Nov",
+        "className": "badge gold"
+      }
+    ],
+    "meta": [
+      {
+        "label": "Currency",
+        "val": "₺ TRY"
+      },
+      {
+        "label": "Visa",
+        "val": "e-Visa ~$51"
+      },
+      {
+        "label": "Cost",
+        "val": "Very Affordable"
+      }
+    ],
+    "contentHtml": "\n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">🌟</span> Turkey — In Extreme Detail\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <h3 class=\"content-h3\">Key Highlights</h3>\n        <ul class=\"content-list\">\n          <li>Top landmarks in Turkey</li><li>Local cultural experiences</li><li>Hidden gems and nature</li>\n        </ul>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">🍖</span> Turkey Food — A Religion\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"food-tags\">\n          <span class=\"food-tag\">Authentic Turkey cuisine</span><span class=\"food-tag\">Must-try street food</span><span class=\"food-tag\">Traditional drinks</span>\n        </div>\n        <p class=\"content-p\">Discover the unique flavors that define Turkey. From street food to fine dining, the culinary scene here is a journey of its own.</p>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">💰</span> Complete Budget Guide — Turkey\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"airport-board\">\n          <div class=\"airport-row\"><span>Category</span><span>Estimate</span></div>\n          <div class=\"airport-row\"><span>Flight from India</span><span>₹40k-90k</span></div>\n          <div class=\"airport-row\"><span>Daily Budget</span><span>₹5k-10k</span></div>\n        </div>\n        <p class=\"content-p\"><strong>Note:</strong> Check seasonal flight deals for best value.</p>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">⚠️</span> Safety Guide & Cultural Tips\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"tip-box\">\n          <p>Generally safe. Follow local advice and respect traditions in Turkey.</p>\n        </div>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">💚</span> Why Turkey Will Change You\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          <p class=\"content-p\">Turkey offers a unique perspective on life that will broaden your horizons.</p>\n        </div>\n      </div>\n    </div>\n  ",
+    "image": "https://images.unsplash.com/photo-1533105079780-92b9be482077?w=400&auto=format&fit=crop&q=70"
+  },
+  {
+    "id": "dest-8",
+    "year": "2028",
+    "heroImg": "https://images.unsplash.com/photo-1533105079780-92b9be482077?w=800&auto=format&fit=crop&q=80",
+    "flag": "🇬🇷",
+    "countryName": "Greece",
+    "tagline": "White Domes, Blue Water & the Birth of Western Thought",
+    "badges": [
+      {
+        "text": "May–Jun, Sep",
+        "className": "badge gold"
+      },
+      {
+        "text": "Dreamy",
+        "className": "badge green"
+      }
+    ],
+    "meta": [
+      {
+        "label": "Currency",
+        "val": "€ Euro"
+      },
+      {
+        "label": "Visa",
+        "val": "Schengen"
+      },
+      {
+        "label": "Islands",
+        "val": "6,000+"
+      }
+    ],
+    "contentHtml": "\n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">🌟</span> Greece — In Extreme Detail\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <h3 class=\"content-h3\">Key Highlights</h3>\n        <ul class=\"content-list\">\n          <li>Top landmarks in Greece</li><li>Local cultural experiences</li><li>Hidden gems and nature</li>\n        </ul>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">🍖</span> Greece Food — A Religion\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"food-tags\">\n          <span class=\"food-tag\">Authentic Greece cuisine</span><span class=\"food-tag\">Must-try street food</span><span class=\"food-tag\">Traditional drinks</span>\n        </div>\n        <p class=\"content-p\">Discover the unique flavors that define Greece. From street food to fine dining, the culinary scene here is a journey of its own.</p>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">💰</span> Complete Budget Guide — Greece\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"airport-board\">\n          <div class=\"airport-row\"><span>Category</span><span>Estimate</span></div>\n          <div class=\"airport-row\"><span>Flight from India</span><span>₹40k-90k</span></div>\n          <div class=\"airport-row\"><span>Daily Budget</span><span>₹5k-10k</span></div>\n        </div>\n        <p class=\"content-p\"><strong>Note:</strong> Check seasonal flight deals for best value.</p>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">⚠️</span> Safety Guide & Cultural Tips\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"tip-box\">\n          <p>Generally safe. Follow local advice and respect traditions in Greece.</p>\n        </div>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">💚</span> Why Greece Will Change You\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          <p class=\"content-p\">Greece offers a unique perspective on life that will broaden your horizons.</p>\n        </div>\n      </div>\n    </div>\n  ",
+    "image": "https://images.unsplash.com/photo-1483729558449-99ef09a8c325?w=400&auto=format&fit=crop&q=70"
+  },
+  {
+    "id": "dest-9",
+    "year": "2029",
+    "heroImg": "https://images.unsplash.com/photo-1528360983277-13d401cdc186?w=800&auto=format&fit=crop&q=80",
+    "flag": "🇲🇦",
+    "countryName": "Morocco",
+    "tagline": "The Golden Sands & Bustling Medinas",
+    "badges": [
+      {
+        "text": "Oct–Dec",
+        "className": "badge gold"
+      }
+    ],
+    "meta": [
+      {
+        "label": "Currency",
+        "val": "TBD"
+      },
+      {
+        "label": "Visa",
+        "val": "TBD"
+      },
+      {
+        "label": "Cost",
+        "val": "TBD"
+      }
+    ],
+    "contentHtml": "\n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">🌟</span> Morocco — In Extreme Detail\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <h3 class=\"content-h3\">Key Highlights</h3>\n        <ul class=\"content-list\">\n          <li>Top landmarks in Morocco</li><li>Local cultural experiences</li><li>Hidden gems and nature</li>\n        </ul>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">🍖</span> Morocco Food — A Religion\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"food-tags\">\n          <span class=\"food-tag\">Authentic Morocco cuisine</span><span class=\"food-tag\">Must-try street food</span><span class=\"food-tag\">Traditional drinks</span>\n        </div>\n        <p class=\"content-p\">Discover the unique flavors that define Morocco. From street food to fine dining, the culinary scene here is a journey of its own.</p>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">💰</span> Complete Budget Guide — Morocco\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"airport-board\">\n          <div class=\"airport-row\"><span>Category</span><span>Estimate</span></div>\n          <div class=\"airport-row\"><span>Flight from India</span><span>₹40k-90k</span></div>\n          <div class=\"airport-row\"><span>Daily Budget</span><span>₹5k-10k</span></div>\n        </div>\n        <p class=\"content-p\"><strong>Note:</strong> Check seasonal flight deals for best value.</p>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">⚠️</span> Safety Guide & Cultural Tips\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"tip-box\">\n          <p>Generally safe. Follow local advice and respect traditions in Morocco.</p>\n        </div>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">💚</span> Why Morocco Will Change You\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          <p class=\"content-p\">Morocco offers a unique perspective on life that will broaden your horizons.</p>\n        </div>\n      </div>\n    </div>\n  ",
+    "image": "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=400&auto=format&fit=crop&q=70"
+  },
+  {
+    "id": "dest-10",
+    "year": "2029",
+    "heroImg": "https://images.unsplash.com/photo-1552832230-c0197dd311b5?w=800&auto=format&fit=crop&q=80",
+    "flag": "🇮🇩",
+    "countryName": "Indonesia",
+    "tagline": "Tropical Paradise & Ancient Temples",
+    "badges": [
+      {
+        "text": "May–Sep",
+        "className": "badge gold"
+      }
+    ],
+    "meta": [
+      {
+        "label": "Currency",
+        "val": "TBD"
+      },
+      {
+        "label": "Visa",
+        "val": "TBD"
+      },
+      {
+        "label": "Cost",
+        "val": "TBD"
+      }
+    ],
+    "contentHtml": "\n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">🌟</span> Indonesia — In Extreme Detail\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <h3 class=\"content-h3\">Key Highlights</h3>\n        <ul class=\"content-list\">\n          <li>Top landmarks in Indonesia</li><li>Local cultural experiences</li><li>Hidden gems and nature</li>\n        </ul>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">🍖</span> Indonesia Food — A Religion\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"food-tags\">\n          <span class=\"food-tag\">Authentic Indonesia cuisine</span><span class=\"food-tag\">Must-try street food</span><span class=\"food-tag\">Traditional drinks</span>\n        </div>\n        <p class=\"content-p\">Discover the unique flavors that define Indonesia. From street food to fine dining, the culinary scene here is a journey of its own.</p>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">💰</span> Complete Budget Guide — Indonesia\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"airport-board\">\n          <div class=\"airport-row\"><span>Category</span><span>Estimate</span></div>\n          <div class=\"airport-row\"><span>Flight from India</span><span>₹40k-90k</span></div>\n          <div class=\"airport-row\"><span>Daily Budget</span><span>₹5k-10k</span></div>\n        </div>\n        <p class=\"content-p\"><strong>Note:</strong> Check seasonal flight deals for best value.</p>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">⚠️</span> Safety Guide & Cultural Tips\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"tip-box\">\n          <p>Generally safe. Follow local advice and respect traditions in Indonesia.</p>\n        </div>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">💚</span> Why Indonesia Will Change You\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          <p class=\"content-p\">Indonesia offers a unique perspective on life that will broaden your horizons.</p>\n        </div>\n      </div>\n    </div>\n  ",
+    "image": "https://images.unsplash.com/photo-1557750255-c76072a7aad1?w=400&auto=format&fit=crop&q=70"
+  },
+  {
+    "id": "dest-11",
+    "year": "2030",
+    "heroImg": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800&auto=format&fit=crop&q=80",
+    "flag": "🇮🇸",
+    "countryName": "Iceland",
+    "tagline": "Land of Fire and Ice",
+    "badges": [
+      {
+        "text": "Sep–Mar",
+        "className": "badge gold"
+      }
+    ],
+    "meta": [
+      {
+        "label": "Currency",
+        "val": "TBD"
+      },
+      {
+        "label": "Visa",
+        "val": "TBD"
+      },
+      {
+        "label": "Cost",
+        "val": "TBD"
+      }
+    ],
+    "contentHtml": "\n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">🌟</span> Iceland — In Extreme Detail\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <h3 class=\"content-h3\">Key Highlights</h3>\n        <ul class=\"content-list\">\n          <li>Blue Lagoon</li><li>Golden Circle</li><li>Northern Lights</li><li>Jökulsárlón Glacier Lagoon</li>\n        </ul>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">🍖</span> Iceland Food — A Religion\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"food-tags\">\n          <span class=\"food-tag\">Skyr</span><span class=\"food-tag\">Fresh Cod</span><span class=\"food-tag\">Rye Bread</span><span class=\"food-tag\">Plokkfiskur</span>\n        </div>\n        <p class=\"content-p\">Discover the unique flavors that define Iceland. From street food to fine dining, the culinary scene here is a journey of its own.</p>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">💰</span> Complete Budget Guide — Iceland\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"airport-board\">\n          <div class=\"airport-row\"><span>Category</span><span>Estimate</span></div>\n          <div class=\"airport-row\"><span>Flight from India</span><span>₹75k-110k</span></div>\n          <div class=\"airport-row\"><span>Daily Budget</span><span>₹15k-25k</span></div>\n        </div>\n        <p class=\"content-p\"><strong>Note:</strong> Book your Blue Lagoon slot weeks in advance.</p>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">⚠️</span> Safety Guide & Cultural Tips\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"tip-box\">\n          <p>Extremely safe. Respect 'closed' signs on roads; they are for your safety.</p>\n        </div>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">💚</span> Why Iceland Will Change You\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          <p class=\"content-p\">Nature in its most dramatic form. It’s where you truly feel the Earth is alive.</p>\n        </div>\n      </div>\n    </div>\n  ",
+    "image": "https://images.unsplash.com/photo-1528360983277-13d401cdc186?w=400&auto=format&fit=crop&q=70"
+  },
+  {
+    "id": "dest-12",
+    "year": "2030",
+    "heroImg": "https://images.unsplash.com/photo-1483729558449-99ef09a8c325?w=800&auto=format&fit=crop&q=80",
+    "flag": "🇳🇴",
+    "countryName": "Norway",
+    "tagline": "Majestic Fjords & Midnight Sun",
+    "badges": [
+      {
+        "text": "Jun–Aug",
+        "className": "badge gold"
+      }
+    ],
+    "meta": [
+      {
+        "label": "Currency",
+        "val": "TBD"
+      },
+      {
+        "label": "Visa",
+        "val": "TBD"
+      },
+      {
+        "label": "Cost",
+        "val": "TBD"
+      }
+    ],
+    "contentHtml": "\n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">🌟</span> Norway — In Extreme Detail\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <h3 class=\"content-h3\">Key Highlights</h3>\n        <ul class=\"content-list\">\n          <li>Top landmarks in Norway</li><li>Local cultural experiences</li><li>Hidden gems and nature</li>\n        </ul>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">🍖</span> Norway Food — A Religion\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"food-tags\">\n          <span class=\"food-tag\">Authentic Norway cuisine</span><span class=\"food-tag\">Must-try street food</span><span class=\"food-tag\">Traditional drinks</span>\n        </div>\n        <p class=\"content-p\">Discover the unique flavors that define Norway. From street food to fine dining, the culinary scene here is a journey of its own.</p>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">💰</span> Complete Budget Guide — Norway\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"airport-board\">\n          <div class=\"airport-row\"><span>Category</span><span>Estimate</span></div>\n          <div class=\"airport-row\"><span>Flight from India</span><span>₹40k-90k</span></div>\n          <div class=\"airport-row\"><span>Daily Budget</span><span>₹5k-10k</span></div>\n        </div>\n        <p class=\"content-p\"><strong>Note:</strong> Check seasonal flight deals for best value.</p>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">⚠️</span> Safety Guide & Cultural Tips\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"tip-box\">\n          <p>Generally safe. Follow local advice and respect traditions in Norway.</p>\n        </div>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">💚</span> Why Norway Will Change You\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          <p class=\"content-p\">Norway offers a unique perspective on life that will broaden your horizons.</p>\n        </div>\n      </div>\n    </div>\n  ",
+    "image": "https://images.unsplash.com/photo-1526392060635-9d6019884377?w=400&auto=format&fit=crop&q=70"
+  },
+  {
+    "id": "dest-13",
+    "year": "2031",
+    "heroImg": "https://images.unsplash.com/photo-1557750255-c76072a7aad1?w=800&auto=format&fit=crop&q=80",
+    "flag": "🇵🇹",
+    "countryName": "Portugal",
+    "tagline": "Cobblestones & Coastal Cliffs",
+    "badges": [
+      {
+        "text": "May–Oct",
+        "className": "badge gold"
+      }
+    ],
+    "meta": [
+      {
+        "label": "Currency",
+        "val": "TBD"
+      },
+      {
+        "label": "Visa",
+        "val": "TBD"
+      },
+      {
+        "label": "Cost",
+        "val": "TBD"
+      }
+    ],
+    "contentHtml": "\n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">🌟</span> Portugal — In Extreme Detail\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <h3 class=\"content-h3\">Key Highlights</h3>\n        <ul class=\"content-list\">\n          <li>Top landmarks in Portugal</li><li>Local cultural experiences</li><li>Hidden gems and nature</li>\n        </ul>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">🍖</span> Portugal Food — A Religion\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"food-tags\">\n          <span class=\"food-tag\">Authentic Portugal cuisine</span><span class=\"food-tag\">Must-try street food</span><span class=\"food-tag\">Traditional drinks</span>\n        </div>\n        <p class=\"content-p\">Discover the unique flavors that define Portugal. From street food to fine dining, the culinary scene here is a journey of its own.</p>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">💰</span> Complete Budget Guide — Portugal\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"airport-board\">\n          <div class=\"airport-row\"><span>Category</span><span>Estimate</span></div>\n          <div class=\"airport-row\"><span>Flight from India</span><span>₹40k-90k</span></div>\n          <div class=\"airport-row\"><span>Daily Budget</span><span>₹5k-10k</span></div>\n        </div>\n        <p class=\"content-p\"><strong>Note:</strong> Check seasonal flight deals for best value.</p>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">⚠️</span> Safety Guide & Cultural Tips\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"tip-box\">\n          <p>Generally safe. Follow local advice and respect traditions in Portugal.</p>\n        </div>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">💚</span> Why Portugal Will Change You\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          <p class=\"content-p\">Portugal offers a unique perspective on life that will broaden your horizons.</p>\n        </div>\n      </div>\n    </div>\n  ",
+    "image": "https://images.unsplash.com/photo-1552832230-c0197dd311b5?w=400&auto=format&fit=crop&q=70"
+  },
+  {
+    "id": "dest-14",
+    "year": "2031",
+    "heroImg": "https://images.unsplash.com/photo-1526392060635-9d6019884377?w=800&auto=format&fit=crop&q=80",
+    "flag": "🇨🇭",
+    "countryName": "Switzerland",
+    "tagline": "Alpine Perfection",
+    "badges": [
+      {
+        "text": "Jun–Sep",
+        "className": "badge gold"
+      }
+    ],
+    "meta": [
+      {
+        "label": "Currency",
+        "val": "TBD"
+      },
+      {
+        "label": "Visa",
+        "val": "TBD"
+      },
+      {
+        "label": "Cost",
+        "val": "TBD"
+      }
+    ],
+    "contentHtml": "\n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">🌟</span> Switzerland — In Extreme Detail\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <h3 class=\"content-h3\">Key Highlights</h3>\n        <ul class=\"content-list\">\n          <li>Jungfraujoch</li><li>Zermatt Matterhorn</li><li>Lucerne</li><li>Interlaken Adventure</li>\n        </ul>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">🍖</span> Switzerland Food — A Religion\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"food-tags\">\n          <span class=\"food-tag\">Fondue</span><span class=\"food-tag\">Raclette</span><span class=\"food-tag\">Chocolate</span><span class=\"food-tag\">Rösti</span>\n        </div>\n        <p class=\"content-p\">Discover the unique flavors that define Switzerland. From street food to fine dining, the culinary scene here is a journey of its own.</p>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">💰</span> Complete Budget Guide — Switzerland\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"airport-board\">\n          <div class=\"airport-row\"><span>Category</span><span>Estimate</span></div>\n          <div class=\"airport-row\"><span>Flight from India</span><span>₹65k-85k</span></div>\n          <div class=\"airport-row\"><span>Daily Budget</span><span>₹18k-28k</span></div>\n        </div>\n        <p class=\"content-p\"><strong>Note:</strong> Swiss Travel Pass covers all trains, boats, and many museums.</p>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">⚠️</span> Safety Guide & Cultural Tips\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"tip-box\">\n          <p>Extremely safe. Tap water is better than bottled water here.</p>\n        </div>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">💚</span> Why Switzerland Will Change You\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          <p class=\"content-p\">The peak of European beauty. Every train window offers a masterclass in landscape.</p>\n        </div>\n      </div>\n    </div>\n  ",
+    "image": "https://images.unsplash.com/photo-1541432901042-2d8bd64b4a9b?w=400&auto=format&fit=crop&q=70"
+  },
+  {
+    "id": "dest-15",
+    "year": "2032",
+    "heroImg": "https://images.unsplash.com/photo-1541432901042-2d8bd64b4a9b?w=800&auto=format&fit=crop&q=80",
+    "flag": "🇰🇷",
+    "countryName": "South Korea",
+    "tagline": "Dynamic Cities & Serene Palaces",
+    "badges": [
+      {
+        "text": "Sep–Nov",
+        "className": "badge gold"
+      }
+    ],
+    "meta": [
+      {
+        "label": "Currency",
+        "val": "TBD"
+      },
+      {
+        "label": "Visa",
+        "val": "TBD"
+      },
+      {
+        "label": "Cost",
+        "val": "TBD"
+      }
+    ],
+    "contentHtml": "\n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">🌟</span> South Korea — In Extreme Detail\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <h3 class=\"content-h3\">Key Highlights</h3>\n        <ul class=\"content-list\">\n          <li>Top landmarks in South Korea</li><li>Local cultural experiences</li><li>Hidden gems and nature</li>\n        </ul>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">🍖</span> South Korea Food — A Religion\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"food-tags\">\n          <span class=\"food-tag\">Authentic South Korea cuisine</span><span class=\"food-tag\">Must-try street food</span><span class=\"food-tag\">Traditional drinks</span>\n        </div>\n        <p class=\"content-p\">Discover the unique flavors that define South Korea. From street food to fine dining, the culinary scene here is a journey of its own.</p>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">💰</span> Complete Budget Guide — South Korea\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"airport-board\">\n          <div class=\"airport-row\"><span>Category</span><span>Estimate</span></div>\n          <div class=\"airport-row\"><span>Flight from India</span><span>₹40k-90k</span></div>\n          <div class=\"airport-row\"><span>Daily Budget</span><span>₹5k-10k</span></div>\n        </div>\n        <p class=\"content-p\"><strong>Note:</strong> Check seasonal flight deals for best value.</p>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">⚠️</span> Safety Guide & Cultural Tips\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"tip-box\">\n          <p>Generally safe. Follow local advice and respect traditions in South Korea.</p>\n        </div>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">💚</span> Why South Korea Will Change You\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          <p class=\"content-p\">South Korea offers a unique perspective on life that will broaden your horizons.</p>\n        </div>\n      </div>\n    </div>\n  ",
+    "image": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=400&auto=format&fit=crop&q=70"
+  },
+  {
+    "id": "dest-16",
+    "year": "2032",
+    "heroImg": "https://images.unsplash.com/photo-1533105079780-92b9be482077?w=800&auto=format&fit=crop&q=80",
+    "flag": "🇫🇷",
+    "countryName": "France",
+    "tagline": "Art, Romance & Cuisine",
+    "badges": [
+      {
+        "text": "Apr–Oct",
+        "className": "badge gold"
+      }
+    ],
+    "meta": [
+      {
+        "label": "Currency",
+        "val": "TBD"
+      },
+      {
+        "label": "Visa",
+        "val": "TBD"
+      },
+      {
+        "label": "Cost",
+        "val": "TBD"
+      }
+    ],
+    "contentHtml": "\n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">🌟</span> France — In Extreme Detail\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <h3 class=\"content-h3\">Key Highlights</h3>\n        <ul class=\"content-list\">\n          <li>Top landmarks in France</li><li>Local cultural experiences</li><li>Hidden gems and nature</li>\n        </ul>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">🍖</span> France Food — A Religion\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"food-tags\">\n          <span class=\"food-tag\">Authentic France cuisine</span><span class=\"food-tag\">Must-try street food</span><span class=\"food-tag\">Traditional drinks</span>\n        </div>\n        <p class=\"content-p\">Discover the unique flavors that define France. From street food to fine dining, the culinary scene here is a journey of its own.</p>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">💰</span> Complete Budget Guide — France\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"airport-board\">\n          <div class=\"airport-row\"><span>Category</span><span>Estimate</span></div>\n          <div class=\"airport-row\"><span>Flight from India</span><span>₹40k-90k</span></div>\n          <div class=\"airport-row\"><span>Daily Budget</span><span>₹5k-10k</span></div>\n        </div>\n        <p class=\"content-p\"><strong>Note:</strong> Check seasonal flight deals for best value.</p>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">⚠️</span> Safety Guide & Cultural Tips\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"tip-box\">\n          <p>Generally safe. Follow local advice and respect traditions in France.</p>\n        </div>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">💚</span> Why France Will Change You\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          <p class=\"content-p\">France offers a unique perspective on life that will broaden your horizons.</p>\n        </div>\n      </div>\n    </div>\n  ",
+    "image": "https://images.unsplash.com/photo-1533105079780-92b9be482077?w=400&auto=format&fit=crop&q=70"
+  },
+  {
+    "id": "dest-17",
+    "year": "2033",
+    "heroImg": "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=800&auto=format&fit=crop&q=80",
+    "flag": "🇦🇷",
+    "countryName": "Argentina",
+    "tagline": "Tango, Glaciers & Wine",
+    "badges": [
+      {
+        "text": "Oct–Apr",
+        "className": "badge gold"
+      }
+    ],
+    "meta": [
+      {
+        "label": "Currency",
+        "val": "TBD"
+      },
+      {
+        "label": "Visa",
+        "val": "TBD"
+      },
+      {
+        "label": "Cost",
+        "val": "TBD"
+      }
+    ],
+    "contentHtml": "\n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">🌟</span> Argentina — In Extreme Detail\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <h3 class=\"content-h3\">Key Highlights</h3>\n        <ul class=\"content-list\">\n          <li>Top landmarks in Argentina</li><li>Local cultural experiences</li><li>Hidden gems and nature</li>\n        </ul>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">🍖</span> Argentina Food — A Religion\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"food-tags\">\n          <span class=\"food-tag\">Authentic Argentina cuisine</span><span class=\"food-tag\">Must-try street food</span><span class=\"food-tag\">Traditional drinks</span>\n        </div>\n        <p class=\"content-p\">Discover the unique flavors that define Argentina. From street food to fine dining, the culinary scene here is a journey of its own.</p>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">💰</span> Complete Budget Guide — Argentina\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"airport-board\">\n          <div class=\"airport-row\"><span>Category</span><span>Estimate</span></div>\n          <div class=\"airport-row\"><span>Flight from India</span><span>₹40k-90k</span></div>\n          <div class=\"airport-row\"><span>Daily Budget</span><span>₹5k-10k</span></div>\n        </div>\n        <p class=\"content-p\"><strong>Note:</strong> Check seasonal flight deals for best value.</p>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">⚠️</span> Safety Guide & Cultural Tips\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"tip-box\">\n          <p>Generally safe. Follow local advice and respect traditions in Argentina.</p>\n        </div>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">💚</span> Why Argentina Will Change You\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          <p class=\"content-p\">Argentina offers a unique perspective on life that will broaden your horizons.</p>\n        </div>\n      </div>\n    </div>\n  ",
+    "image": "https://images.unsplash.com/photo-1483729558449-99ef09a8c325?w=400&auto=format&fit=crop&q=70"
+  },
+  {
+    "id": "dest-18",
+    "year": "2033",
+    "heroImg": "https://images.unsplash.com/photo-1528360983277-13d401cdc186?w=800&auto=format&fit=crop&q=80",
+    "flag": "🇲🇽",
+    "countryName": "Mexico",
+    "tagline": "Vibrant Culture & Mayan Ruins",
+    "badges": [
+      {
+        "text": "Dec–Apr",
+        "className": "badge gold"
+      }
+    ],
+    "meta": [
+      {
+        "label": "Currency",
+        "val": "TBD"
+      },
+      {
+        "label": "Visa",
+        "val": "TBD"
+      },
+      {
+        "label": "Cost",
+        "val": "TBD"
+      }
+    ],
+    "contentHtml": "\n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">🌟</span> Mexico — In Extreme Detail\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <h3 class=\"content-h3\">Key Highlights</h3>\n        <ul class=\"content-list\">\n          <li>Top landmarks in Mexico</li><li>Local cultural experiences</li><li>Hidden gems and nature</li>\n        </ul>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">🍖</span> Mexico Food — A Religion\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"food-tags\">\n          <span class=\"food-tag\">Authentic Mexico cuisine</span><span class=\"food-tag\">Must-try street food</span><span class=\"food-tag\">Traditional drinks</span>\n        </div>\n        <p class=\"content-p\">Discover the unique flavors that define Mexico. From street food to fine dining, the culinary scene here is a journey of its own.</p>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">💰</span> Complete Budget Guide — Mexico\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"airport-board\">\n          <div class=\"airport-row\"><span>Category</span><span>Estimate</span></div>\n          <div class=\"airport-row\"><span>Flight from India</span><span>₹40k-90k</span></div>\n          <div class=\"airport-row\"><span>Daily Budget</span><span>₹5k-10k</span></div>\n        </div>\n        <p class=\"content-p\"><strong>Note:</strong> Check seasonal flight deals for best value.</p>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">⚠️</span> Safety Guide & Cultural Tips\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"tip-box\">\n          <p>Generally safe. Follow local advice and respect traditions in Mexico.</p>\n        </div>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">💚</span> Why Mexico Will Change You\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          <p class=\"content-p\">Mexico offers a unique perspective on life that will broaden your horizons.</p>\n        </div>\n      </div>\n    </div>\n  ",
+    "image": "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=400&auto=format&fit=crop&q=70"
+  },
+  {
+    "id": "dest-19",
+    "year": "2034",
+    "heroImg": "https://images.unsplash.com/photo-1552832230-c0197dd311b5?w=800&auto=format&fit=crop&q=80",
+    "flag": "🇿🇦",
+    "countryName": "South Africa",
+    "tagline": "Wild Safaris & Scenic Coasts",
+    "badges": [
+      {
+        "text": "May–Oct",
+        "className": "badge gold"
+      }
+    ],
+    "meta": [
+      {
+        "label": "Currency",
+        "val": "TBD"
+      },
+      {
+        "label": "Visa",
+        "val": "TBD"
+      },
+      {
+        "label": "Cost",
+        "val": "TBD"
+      }
+    ],
+    "contentHtml": "\n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">🌟</span> South Africa — In Extreme Detail\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <h3 class=\"content-h3\">Key Highlights</h3>\n        <ul class=\"content-list\">\n          <li>Top landmarks in South Africa</li><li>Local cultural experiences</li><li>Hidden gems and nature</li>\n        </ul>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">🍖</span> South Africa Food — A Religion\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"food-tags\">\n          <span class=\"food-tag\">Authentic South Africa cuisine</span><span class=\"food-tag\">Must-try street food</span><span class=\"food-tag\">Traditional drinks</span>\n        </div>\n        <p class=\"content-p\">Discover the unique flavors that define South Africa. From street food to fine dining, the culinary scene here is a journey of its own.</p>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">💰</span> Complete Budget Guide — South Africa\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"airport-board\">\n          <div class=\"airport-row\"><span>Category</span><span>Estimate</span></div>\n          <div class=\"airport-row\"><span>Flight from India</span><span>₹40k-90k</span></div>\n          <div class=\"airport-row\"><span>Daily Budget</span><span>₹5k-10k</span></div>\n        </div>\n        <p class=\"content-p\"><strong>Note:</strong> Check seasonal flight deals for best value.</p>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">⚠️</span> Safety Guide & Cultural Tips\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"tip-box\">\n          <p>Generally safe. Follow local advice and respect traditions in South Africa.</p>\n        </div>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">💚</span> Why South Africa Will Change You\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          <p class=\"content-p\">South Africa offers a unique perspective on life that will broaden your horizons.</p>\n        </div>\n      </div>\n    </div>\n  ",
+    "image": "https://images.unsplash.com/photo-1557750255-c76072a7aad1?w=400&auto=format&fit=crop&q=70"
+  },
+  {
+    "id": "dest-20",
+    "year": "2034",
+    "heroImg": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800&auto=format&fit=crop&q=80",
+    "flag": "🇪🇬",
+    "countryName": "Egypt",
+    "tagline": "Pharaohs & The Flowing Nile",
+    "badges": [
+      {
+        "text": "Oct–Apr",
+        "className": "badge gold"
+      }
+    ],
+    "meta": [
+      {
+        "label": "Currency",
+        "val": "TBD"
+      },
+      {
+        "label": "Visa",
+        "val": "TBD"
+      },
+      {
+        "label": "Cost",
+        "val": "TBD"
+      }
+    ],
+    "contentHtml": "\n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">🌟</span> Egypt — In Extreme Detail\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <h3 class=\"content-h3\">Key Highlights</h3>\n        <ul class=\"content-list\">\n          <li>Top landmarks in Egypt</li><li>Local cultural experiences</li><li>Hidden gems and nature</li>\n        </ul>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">🍖</span> Egypt Food — A Religion\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"food-tags\">\n          <span class=\"food-tag\">Authentic Egypt cuisine</span><span class=\"food-tag\">Must-try street food</span><span class=\"food-tag\">Traditional drinks</span>\n        </div>\n        <p class=\"content-p\">Discover the unique flavors that define Egypt. From street food to fine dining, the culinary scene here is a journey of its own.</p>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">💰</span> Complete Budget Guide — Egypt\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"airport-board\">\n          <div class=\"airport-row\"><span>Category</span><span>Estimate</span></div>\n          <div class=\"airport-row\"><span>Flight from India</span><span>₹40k-90k</span></div>\n          <div class=\"airport-row\"><span>Daily Budget</span><span>₹5k-10k</span></div>\n        </div>\n        <p class=\"content-p\"><strong>Note:</strong> Check seasonal flight deals for best value.</p>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">⚠️</span> Safety Guide & Cultural Tips\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"tip-box\">\n          <p>Generally safe. Follow local advice and respect traditions in Egypt.</p>\n        </div>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">💚</span> Why Egypt Will Change You\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          <p class=\"content-p\">Egypt offers a unique perspective on life that will broaden your horizons.</p>\n        </div>\n      </div>\n    </div>\n  ",
+    "image": "https://images.unsplash.com/photo-1528360983277-13d401cdc186?w=400&auto=format&fit=crop&q=70"
+  },
+  {
+    "id": "dest-21",
+    "year": "2035",
+    "heroImg": "https://images.unsplash.com/photo-1483729558449-99ef09a8c325?w=800&auto=format&fit=crop&q=80",
+    "flag": "🇳🇿",
+    "countryName": "New Zealand",
+    "tagline": "Untamed Wilderness & Adventure",
+    "badges": [
+      {
+        "text": "Dec–Mar",
+        "className": "badge gold"
+      }
+    ],
+    "meta": [
+      {
+        "label": "Currency",
+        "val": "TBD"
+      },
+      {
+        "label": "Visa",
+        "val": "TBD"
+      },
+      {
+        "label": "Cost",
+        "val": "TBD"
+      }
+    ],
+    "contentHtml": "\n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">🌟</span> New Zealand — In Extreme Detail\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <h3 class=\"content-h3\">Key Highlights</h3>\n        <ul class=\"content-list\">\n          <li>Top landmarks in New Zealand</li><li>Local cultural experiences</li><li>Hidden gems and nature</li>\n        </ul>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">🍖</span> New Zealand Food — A Religion\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"food-tags\">\n          <span class=\"food-tag\">Authentic New Zealand cuisine</span><span class=\"food-tag\">Must-try street food</span><span class=\"food-tag\">Traditional drinks</span>\n        </div>\n        <p class=\"content-p\">Discover the unique flavors that define New Zealand. From street food to fine dining, the culinary scene here is a journey of its own.</p>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">💰</span> Complete Budget Guide — New Zealand\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"airport-board\">\n          <div class=\"airport-row\"><span>Category</span><span>Estimate</span></div>\n          <div class=\"airport-row\"><span>Flight from India</span><span>₹40k-90k</span></div>\n          <div class=\"airport-row\"><span>Daily Budget</span><span>₹5k-10k</span></div>\n        </div>\n        <p class=\"content-p\"><strong>Note:</strong> Check seasonal flight deals for best value.</p>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">⚠️</span> Safety Guide & Cultural Tips\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"tip-box\">\n          <p>Generally safe. Follow local advice and respect traditions in New Zealand.</p>\n        </div>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">💚</span> Why New Zealand Will Change You\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          <p class=\"content-p\">New Zealand offers a unique perspective on life that will broaden your horizons.</p>\n        </div>\n      </div>\n    </div>\n  ",
+    "image": "https://images.unsplash.com/photo-1526392060635-9d6019884377?w=400&auto=format&fit=crop&q=70"
+  },
+  {
+    "id": "dest-22",
+    "year": "2035",
+    "heroImg": "https://images.unsplash.com/photo-1557750255-c76072a7aad1?w=800&auto=format&fit=crop&q=80",
+    "flag": "🇦🇺",
+    "countryName": "Australia",
+    "tagline": "Outback, Reefs & Urban Icons",
+    "badges": [
+      {
+        "text": "Sep–Nov",
+        "className": "badge gold"
+      }
+    ],
+    "meta": [
+      {
+        "label": "Currency",
+        "val": "TBD"
+      },
+      {
+        "label": "Visa",
+        "val": "TBD"
+      },
+      {
+        "label": "Cost",
+        "val": "TBD"
+      }
+    ],
+    "contentHtml": "\n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">🌟</span> Australia — In Extreme Detail\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <h3 class=\"content-h3\">Key Highlights</h3>\n        <ul class=\"content-list\">\n          <li>Top landmarks in Australia</li><li>Local cultural experiences</li><li>Hidden gems and nature</li>\n        </ul>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">🍖</span> Australia Food — A Religion\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"food-tags\">\n          <span class=\"food-tag\">Authentic Australia cuisine</span><span class=\"food-tag\">Must-try street food</span><span class=\"food-tag\">Traditional drinks</span>\n        </div>\n        <p class=\"content-p\">Discover the unique flavors that define Australia. From street food to fine dining, the culinary scene here is a journey of its own.</p>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">💰</span> Complete Budget Guide — Australia\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"airport-board\">\n          <div class=\"airport-row\"><span>Category</span><span>Estimate</span></div>\n          <div class=\"airport-row\"><span>Flight from India</span><span>₹40k-90k</span></div>\n          <div class=\"airport-row\"><span>Daily Budget</span><span>₹5k-10k</span></div>\n        </div>\n        <p class=\"content-p\"><strong>Note:</strong> Check seasonal flight deals for best value.</p>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">⚠️</span> Safety Guide & Cultural Tips\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"tip-box\">\n          <p>Generally safe. Follow local advice and respect traditions in Australia.</p>\n        </div>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">💚</span> Why Australia Will Change You\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          <p class=\"content-p\">Australia offers a unique perspective on life that will broaden your horizons.</p>\n        </div>\n      </div>\n    </div>\n  ",
+    "image": "https://images.unsplash.com/photo-1552832230-c0197dd311b5?w=400&auto=format&fit=crop&q=70"
+  },
+  {
+    "id": "dest-23",
+    "year": "2036",
+    "heroImg": "https://images.unsplash.com/photo-1526392060635-9d6019884377?w=800&auto=format&fit=crop&q=80",
+    "flag": "🇪🇸",
+    "countryName": "Spain",
+    "tagline": "Flamenco, Tapas & Sunshine",
+    "badges": [
+      {
+        "text": "May–Oct",
+        "className": "badge gold"
+      }
+    ],
+    "meta": [
+      {
+        "label": "Currency",
+        "val": "TBD"
+      },
+      {
+        "label": "Visa",
+        "val": "TBD"
+      },
+      {
+        "label": "Cost",
+        "val": "TBD"
+      }
+    ],
+    "contentHtml": "\n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">🌟</span> Spain — In Extreme Detail\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <h3 class=\"content-h3\">Key Highlights</h3>\n        <ul class=\"content-list\">\n          <li>Top landmarks in Spain</li><li>Local cultural experiences</li><li>Hidden gems and nature</li>\n        </ul>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">🍖</span> Spain Food — A Religion\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"food-tags\">\n          <span class=\"food-tag\">Authentic Spain cuisine</span><span class=\"food-tag\">Must-try street food</span><span class=\"food-tag\">Traditional drinks</span>\n        </div>\n        <p class=\"content-p\">Discover the unique flavors that define Spain. From street food to fine dining, the culinary scene here is a journey of its own.</p>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">💰</span> Complete Budget Guide — Spain\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"airport-board\">\n          <div class=\"airport-row\"><span>Category</span><span>Estimate</span></div>\n          <div class=\"airport-row\"><span>Flight from India</span><span>₹40k-90k</span></div>\n          <div class=\"airport-row\"><span>Daily Budget</span><span>₹5k-10k</span></div>\n        </div>\n        <p class=\"content-p\"><strong>Note:</strong> Check seasonal flight deals for best value.</p>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">⚠️</span> Safety Guide & Cultural Tips\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"tip-box\">\n          <p>Generally safe. Follow local advice and respect traditions in Spain.</p>\n        </div>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">💚</span> Why Spain Will Change You\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          <p class=\"content-p\">Spain offers a unique perspective on life that will broaden your horizons.</p>\n        </div>\n      </div>\n    </div>\n  ",
+    "image": "https://source.unsplash.com/800x600/?Moroccorevisit"
+  },
+  {
+    "id": "dest-24",
+    "year": "2036",
+    "heroImg": "https://images.unsplash.com/photo-1541432901042-2d8bd64b4a9b?w=800&auto=format&fit=crop&q=80",
+    "flag": "🇩🇪",
+    "countryName": "Germany",
+    "tagline": "Castles, History & Engineering",
+    "badges": [
+      {
+        "text": "May–Sep",
+        "className": "badge gold"
+      }
+    ],
+    "meta": [
+      {
+        "label": "Currency",
+        "val": "TBD"
+      },
+      {
+        "label": "Visa",
+        "val": "TBD"
+      },
+      {
+        "label": "Cost",
+        "val": "TBD"
+      }
+    ],
+    "contentHtml": "\n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">🌟</span> Germany — In Extreme Detail\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <h3 class=\"content-h3\">Key Highlights</h3>\n        <ul class=\"content-list\">\n          <li>Top landmarks in Germany</li><li>Local cultural experiences</li><li>Hidden gems and nature</li>\n        </ul>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">🍖</span> Germany Food — A Religion\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"food-tags\">\n          <span class=\"food-tag\">Authentic Germany cuisine</span><span class=\"food-tag\">Must-try street food</span><span class=\"food-tag\">Traditional drinks</span>\n        </div>\n        <p class=\"content-p\">Discover the unique flavors that define Germany. From street food to fine dining, the culinary scene here is a journey of its own.</p>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">💰</span> Complete Budget Guide — Germany\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"airport-board\">\n          <div class=\"airport-row\"><span>Category</span><span>Estimate</span></div>\n          <div class=\"airport-row\"><span>Flight from India</span><span>₹40k-90k</span></div>\n          <div class=\"airport-row\"><span>Daily Budget</span><span>₹5k-10k</span></div>\n        </div>\n        <p class=\"content-p\"><strong>Note:</strong> Check seasonal flight deals for best value.</p>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">⚠️</span> Safety Guide & Cultural Tips\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"tip-box\">\n          <p>Generally safe. Follow local advice and respect traditions in Germany.</p>\n        </div>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">💚</span> Why Germany Will Change You\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          <p class=\"content-p\">Germany offers a unique perspective on life that will broaden your horizons.</p>\n        </div>\n      </div>\n    </div>\n  ",
+    "image": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=400&auto=format&fit=crop&q=70"
+  },
+  {
+    "id": "dest-25",
+    "year": "2037",
+    "heroImg": "https://images.unsplash.com/photo-1533105079780-92b9be482077?w=800&auto=format&fit=crop&q=80",
+    "flag": "🇦🇹",
+    "countryName": "Austria",
+    "tagline": "Classical Elegance & Mountains",
+    "badges": [
+      {
+        "text": "Jun–Sep",
+        "className": "badge gold"
+      }
+    ],
+    "meta": [
+      {
+        "label": "Currency",
+        "val": "TBD"
+      },
+      {
+        "label": "Visa",
+        "val": "TBD"
+      },
+      {
+        "label": "Cost",
+        "val": "TBD"
+      }
+    ],
+    "contentHtml": "\n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">🌟</span> Austria — In Extreme Detail\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <h3 class=\"content-h3\">Key Highlights</h3>\n        <ul class=\"content-list\">\n          <li>Top landmarks in Austria</li><li>Local cultural experiences</li><li>Hidden gems and nature</li>\n        </ul>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">🍖</span> Austria Food — A Religion\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"food-tags\">\n          <span class=\"food-tag\">Authentic Austria cuisine</span><span class=\"food-tag\">Must-try street food</span><span class=\"food-tag\">Traditional drinks</span>\n        </div>\n        <p class=\"content-p\">Discover the unique flavors that define Austria. From street food to fine dining, the culinary scene here is a journey of its own.</p>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">💰</span> Complete Budget Guide — Austria\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"airport-board\">\n          <div class=\"airport-row\"><span>Category</span><span>Estimate</span></div>\n          <div class=\"airport-row\"><span>Flight from India</span><span>₹40k-90k</span></div>\n          <div class=\"airport-row\"><span>Daily Budget</span><span>₹5k-10k</span></div>\n        </div>\n        <p class=\"content-p\"><strong>Note:</strong> Check seasonal flight deals for best value.</p>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">⚠️</span> Safety Guide & Cultural Tips\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"tip-box\">\n          <p>Generally safe. Follow local advice and respect traditions in Austria.</p>\n        </div>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">💚</span> Why Austria Will Change You\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          <p class=\"content-p\">Austria offers a unique perspective on life that will broaden your horizons.</p>\n        </div>\n      </div>\n    </div>\n  ",
+    "image": "https://images.unsplash.com/photo-1533105079780-92b9be482077?w=400&auto=format&fit=crop&q=70"
+  },
+  {
+    "id": "dest-26",
+    "year": "2037",
+    "heroImg": "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=800&auto=format&fit=crop&q=80",
+    "flag": "🇳🇱",
+    "countryName": "Netherlands",
+    "tagline": "Canals, Tulips & Windmills",
+    "badges": [
+      {
+        "text": "Apr–Oct",
+        "className": "badge gold"
+      }
+    ],
+    "meta": [
+      {
+        "label": "Currency",
+        "val": "TBD"
+      },
+      {
+        "label": "Visa",
+        "val": "TBD"
+      },
+      {
+        "label": "Cost",
+        "val": "TBD"
+      }
+    ],
+    "contentHtml": "\n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">🌟</span> Netherlands — In Extreme Detail\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <h3 class=\"content-h3\">Key Highlights</h3>\n        <ul class=\"content-list\">\n          <li>Top landmarks in Netherlands</li><li>Local cultural experiences</li><li>Hidden gems and nature</li>\n        </ul>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">🍖</span> Netherlands Food — A Religion\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"food-tags\">\n          <span class=\"food-tag\">Authentic Netherlands cuisine</span><span class=\"food-tag\">Must-try street food</span><span class=\"food-tag\">Traditional drinks</span>\n        </div>\n        <p class=\"content-p\">Discover the unique flavors that define Netherlands. From street food to fine dining, the culinary scene here is a journey of its own.</p>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">💰</span> Complete Budget Guide — Netherlands\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"airport-board\">\n          <div class=\"airport-row\"><span>Category</span><span>Estimate</span></div>\n          <div class=\"airport-row\"><span>Flight from India</span><span>₹40k-90k</span></div>\n          <div class=\"airport-row\"><span>Daily Budget</span><span>₹5k-10k</span></div>\n        </div>\n        <p class=\"content-p\"><strong>Note:</strong> Check seasonal flight deals for best value.</p>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">⚠️</span> Safety Guide & Cultural Tips\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"tip-box\">\n          <p>Generally safe. Follow local advice and respect traditions in Netherlands.</p>\n        </div>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">💚</span> Why Netherlands Will Change You\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          <p class=\"content-p\">Netherlands offers a unique perspective on life that will broaden your horizons.</p>\n        </div>\n      </div>\n    </div>\n  ",
+    "image": "https://images.unsplash.com/photo-1483729558449-99ef09a8c325?w=400&auto=format&fit=crop&q=70"
+  },
+  {
+    "id": "dest-27",
+    "year": "2038",
+    "heroImg": "https://images.unsplash.com/photo-1528360983277-13d401cdc186?w=800&auto=format&fit=crop&q=80",
+    "flag": "🇨🇦",
+    "countryName": "Canada",
+    "tagline": "Lakes, Mountains & Vast Nature",
+    "badges": [
+      {
+        "text": "Jun–Sep",
+        "className": "badge gold"
+      }
+    ],
+    "meta": [
+      {
+        "label": "Currency",
+        "val": "TBD"
+      },
+      {
+        "label": "Visa",
+        "val": "TBD"
+      },
+      {
+        "label": "Cost",
+        "val": "TBD"
+      }
+    ],
+    "contentHtml": "\n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">🌟</span> Canada — In Extreme Detail\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <h3 class=\"content-h3\">Key Highlights</h3>\n        <ul class=\"content-list\">\n          <li>Top landmarks in Canada</li><li>Local cultural experiences</li><li>Hidden gems and nature</li>\n        </ul>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">🍖</span> Canada Food — A Religion\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"food-tags\">\n          <span class=\"food-tag\">Authentic Canada cuisine</span><span class=\"food-tag\">Must-try street food</span><span class=\"food-tag\">Traditional drinks</span>\n        </div>\n        <p class=\"content-p\">Discover the unique flavors that define Canada. From street food to fine dining, the culinary scene here is a journey of its own.</p>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">💰</span> Complete Budget Guide — Canada\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"airport-board\">\n          <div class=\"airport-row\"><span>Category</span><span>Estimate</span></div>\n          <div class=\"airport-row\"><span>Flight from India</span><span>₹40k-90k</span></div>\n          <div class=\"airport-row\"><span>Daily Budget</span><span>₹5k-10k</span></div>\n        </div>\n        <p class=\"content-p\"><strong>Note:</strong> Check seasonal flight deals for best value.</p>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">⚠️</span> Safety Guide & Cultural Tips\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"tip-box\">\n          <p>Generally safe. Follow local advice and respect traditions in Canada.</p>\n        </div>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">💚</span> Why Canada Will Change You\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          <p class=\"content-p\">Canada offers a unique perspective on life that will broaden your horizons.</p>\n        </div>\n      </div>\n    </div>\n  ",
+    "image": "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=400&auto=format&fit=crop&q=70"
+  },
+  {
+    "id": "dest-28",
+    "year": "2038",
+    "heroImg": "https://images.unsplash.com/photo-1552832230-c0197dd311b5?w=800&auto=format&fit=crop&q=80",
+    "flag": "🇨🇱",
+    "countryName": "Chile",
+    "tagline": "Deserts, Glaciers & Wine",
+    "badges": [
+      {
+        "text": "Oct–Mar",
+        "className": "badge gold"
+      }
+    ],
+    "meta": [
+      {
+        "label": "Currency",
+        "val": "TBD"
+      },
+      {
+        "label": "Visa",
+        "val": "TBD"
+      },
+      {
+        "label": "Cost",
+        "val": "TBD"
+      }
+    ],
+    "contentHtml": "\n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">🌟</span> Chile — In Extreme Detail\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <h3 class=\"content-h3\">Key Highlights</h3>\n        <ul class=\"content-list\">\n          <li>Top landmarks in Chile</li><li>Local cultural experiences</li><li>Hidden gems and nature</li>\n        </ul>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">🍖</span> Chile Food — A Religion\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"food-tags\">\n          <span class=\"food-tag\">Authentic Chile cuisine</span><span class=\"food-tag\">Must-try street food</span><span class=\"food-tag\">Traditional drinks</span>\n        </div>\n        <p class=\"content-p\">Discover the unique flavors that define Chile. From street food to fine dining, the culinary scene here is a journey of its own.</p>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">💰</span> Complete Budget Guide — Chile\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"airport-board\">\n          <div class=\"airport-row\"><span>Category</span><span>Estimate</span></div>\n          <div class=\"airport-row\"><span>Flight from India</span><span>₹40k-90k</span></div>\n          <div class=\"airport-row\"><span>Daily Budget</span><span>₹5k-10k</span></div>\n        </div>\n        <p class=\"content-p\"><strong>Note:</strong> Check seasonal flight deals for best value.</p>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">⚠️</span> Safety Guide & Cultural Tips\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"tip-box\">\n          <p>Generally safe. Follow local advice and respect traditions in Chile.</p>\n        </div>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">💚</span> Why Chile Will Change You\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          <p class=\"content-p\">Chile offers a unique perspective on life that will broaden your horizons.</p>\n        </div>\n      </div>\n    </div>\n  ",
+    "image": "https://images.unsplash.com/photo-1557750255-c76072a7aad1?w=400&auto=format&fit=crop&q=70"
+  },
+  {
+    "id": "dest-29",
+    "year": "2039",
+    "heroImg": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800&auto=format&fit=crop&q=80",
+    "flag": "🇵🇭",
+    "countryName": "Philippines",
+    "tagline": "7,000 Islands of Paradise",
+    "badges": [
+      {
+        "text": "Dec–May",
+        "className": "badge gold"
+      }
+    ],
+    "meta": [
+      {
+        "label": "Currency",
+        "val": "TBD"
+      },
+      {
+        "label": "Visa",
+        "val": "TBD"
+      },
+      {
+        "label": "Cost",
+        "val": "TBD"
+      }
+    ],
+    "contentHtml": "\n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">🌟</span> Philippines — In Extreme Detail\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <h3 class=\"content-h3\">Key Highlights</h3>\n        <ul class=\"content-list\">\n          <li>Top landmarks in Philippines</li><li>Local cultural experiences</li><li>Hidden gems and nature</li>\n        </ul>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">🍖</span> Philippines Food — A Religion\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"food-tags\">\n          <span class=\"food-tag\">Authentic Philippines cuisine</span><span class=\"food-tag\">Must-try street food</span><span class=\"food-tag\">Traditional drinks</span>\n        </div>\n        <p class=\"content-p\">Discover the unique flavors that define Philippines. From street food to fine dining, the culinary scene here is a journey of its own.</p>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">💰</span> Complete Budget Guide — Philippines\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"airport-board\">\n          <div class=\"airport-row\"><span>Category</span><span>Estimate</span></div>\n          <div class=\"airport-row\"><span>Flight from India</span><span>₹40k-90k</span></div>\n          <div class=\"airport-row\"><span>Daily Budget</span><span>₹5k-10k</span></div>\n        </div>\n        <p class=\"content-p\"><strong>Note:</strong> Check seasonal flight deals for best value.</p>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">⚠️</span> Safety Guide & Cultural Tips\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"tip-box\">\n          <p>Generally safe. Follow local advice and respect traditions in Philippines.</p>\n        </div>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">💚</span> Why Philippines Will Change You\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          <p class=\"content-p\">Philippines offers a unique perspective on life that will broaden your horizons.</p>\n        </div>\n      </div>\n    </div>\n  ",
+    "image": "https://images.unsplash.com/photo-1528360983277-13d401cdc186?w=400&auto=format&fit=crop&q=70"
+  },
+  {
+    "id": "dest-30",
+    "year": "2039",
+    "heroImg": "https://images.unsplash.com/photo-1483729558449-99ef09a8c325?w=800&auto=format&fit=crop&q=80",
+    "flag": "🇱🇰",
+    "countryName": "Sri Lanka",
+    "tagline": "Tea Estates & Wildlife",
+    "badges": [
+      {
+        "text": "Dec–Mar",
+        "className": "badge gold"
+      }
+    ],
+    "meta": [
+      {
+        "label": "Currency",
+        "val": "TBD"
+      },
+      {
+        "label": "Visa",
+        "val": "TBD"
+      },
+      {
+        "label": "Cost",
+        "val": "TBD"
+      }
+    ],
+    "contentHtml": "\n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">🌟</span> Sri Lanka — In Extreme Detail\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <h3 class=\"content-h3\">Key Highlights</h3>\n        <ul class=\"content-list\">\n          <li>Sigiriya Rock</li><li>Ella Train Ride</li><li>Galle Fort</li><li>Yala Safari</li>\n        </ul>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">🍖</span> Sri Lanka Food — A Religion\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"food-tags\">\n          <span class=\"food-tag\">Kottu Roti</span><span class=\"food-tag\">Fish Curry</span><span class=\"food-tag\">Hoppers</span><span class=\"food-tag\">Ceylon Tea</span>\n        </div>\n        <p class=\"content-p\">Discover the unique flavors that define Sri Lanka. From street food to fine dining, the culinary scene here is a journey of its own.</p>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">💰</span> Complete Budget Guide — Sri Lanka\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"airport-board\">\n          <div class=\"airport-row\"><span>Category</span><span>Estimate</span></div>\n          <div class=\"airport-row\"><span>Flight from India</span><span>₹15k-25k</span></div>\n          <div class=\"airport-row\"><span>Daily Budget</span><span>₹2k-5k</span></div>\n        </div>\n        <p class=\"content-p\"><strong>Note:</strong> The train from Kandy to Ella is the world's most beautiful rail journey.</p>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">⚠️</span> Safety Guide & Cultural Tips\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"tip-box\">\n          <p>Safe and friendly. Tuk-tuks are everywhere; agree on a price first.</p>\n        </div>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">💚</span> Why Sri Lanka Will Change You\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          <p class=\"content-p\">Emerald tea plantations and wild elephants. It's an island that feels like a big warm hug.</p>\n        </div>\n      </div>\n    </div>\n  ",
+    "image": "https://images.unsplash.com/photo-1526392060635-9d6019884377?w=400&auto=format&fit=crop&q=70"
+  },
+  {
+    "id": "dest-31",
+    "year": "2040",
+    "heroImg": "https://images.unsplash.com/photo-1557750255-c76072a7aad1?w=800&auto=format&fit=crop&q=80",
+    "flag": "🇳🇵",
+    "countryName": "Nepal",
+    "tagline": "The Roof of the World",
+    "badges": [
+      {
+        "text": "Oct–Dec",
+        "className": "badge gold"
+      }
+    ],
+    "meta": [
+      {
+        "label": "Currency",
+        "val": "TBD"
+      },
+      {
+        "label": "Visa",
+        "val": "TBD"
+      },
+      {
+        "label": "Cost",
+        "val": "TBD"
+      }
+    ],
+    "contentHtml": "\n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">🌟</span> Nepal — In Extreme Detail\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <h3 class=\"content-h3\">Key Highlights</h3>\n        <ul class=\"content-list\">\n          <li>Everest Base Camp</li><li>Kathmandu Durbar Square</li><li>Pokhara Lake</li><li>Chitwan Jungle</li>\n        </ul>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">🍖</span> Nepal Food — A Religion\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"food-tags\">\n          <span class=\"food-tag\">Momos</span><span class=\"food-tag\">Dal Bhat</span><span class=\"food-tag\">Thukpa</span><span class=\"food-tag\">Sel Roti</span>\n        </div>\n        <p class=\"content-p\">Discover the unique flavors that define Nepal. From street food to fine dining, the culinary scene here is a journey of its own.</p>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">💰</span> Complete Budget Guide — Nepal\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"airport-board\">\n          <div class=\"airport-row\"><span>Category</span><span>Estimate</span></div>\n          <div class=\"airport-row\"><span>Flight from India</span><span>₹12k-22k</span></div>\n          <div class=\"airport-row\"><span>Daily Budget</span><span>₹1.5k-4k</span></div>\n        </div>\n        <p class=\"content-p\"><strong>Note:</strong> Trekking permits are required for most mountain routes.</p>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">⚠️</span> Safety Guide & Cultural Tips\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"tip-box\">\n          <p>Safe. High altitude is your main risk; take acclimatization seriously.</p>\n        </div>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">💚</span> Why Nepal Will Change You\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          <p class=\"content-p\">The roof of the world. Standing among the Himalayas will change your perspective on scale.</p>\n        </div>\n      </div>\n    </div>\n  ",
+    "image": "https://images.unsplash.com/photo-1552832230-c0197dd311b5?w=400&auto=format&fit=crop&q=70"
+  },
+  {
+    "id": "dest-32",
+    "year": "2040",
+    "heroImg": "https://images.unsplash.com/photo-1526392060635-9d6019884377?w=800&auto=format&fit=crop&q=80",
+    "flag": "🇧🇹",
+    "countryName": "Bhutan",
+    "tagline": "The Kingdom of Happiness",
+    "badges": [
+      {
+        "text": "Oct–Dec",
+        "className": "badge gold"
+      }
+    ],
+    "meta": [
+      {
+        "label": "Currency",
+        "val": "TBD"
+      },
+      {
+        "label": "Visa",
+        "val": "TBD"
+      },
+      {
+        "label": "Cost",
+        "val": "TBD"
+      }
+    ],
+    "contentHtml": "\n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">🌟</span> Bhutan — In Extreme Detail\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <h3 class=\"content-h3\">Key Highlights</h3>\n        <ul class=\"content-list\">\n          <li>Tiger's Nest Monastery</li><li>Punakha Dzong</li><li>Dochula Pass</li><li>Thimphu City</li>\n        </ul>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">🍖</span> Bhutan Food — A Religion\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"food-tags\">\n          <span class=\"food-tag\">Ema Datshi (Chili Cheese)</span><span class=\"food-tag\">Red Rice</span><span class=\"food-tag\">Suja (Butter Tea)</span><span class=\"food-tag\">Jasha Maroo</span>\n        </div>\n        <p class=\"content-p\">Discover the unique flavors that define Bhutan. From street food to fine dining, the culinary scene here is a journey of its own.</p>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">💰</span> Complete Budget Guide — Bhutan\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"airport-board\">\n          <div class=\"airport-row\"><span>Category</span><span>Estimate</span></div>\n          <div class=\"airport-row\"><span>Flight from India</span><span>₹15k-25k</span></div>\n          <div class=\"airport-row\"><span>Daily Budget</span><span>₹18k-25k</span></div>\n        </div>\n        <p class=\"content-p\"><strong>Note:</strong> Sustainable Development Fee (SDF) is required for tourists.</p>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">⚠️</span> Safety Guide & Cultural Tips\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"tip-box\">\n          <p>Extremely safe. Smoking is generally prohibited in public places.</p>\n        </div>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">💚</span> Why Bhutan Will Change You\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          <p class=\"content-p\">The last Shangri-La. A country that measures Gross National Happiness instead of GDP.</p>\n        </div>\n      </div>\n    </div>\n  ",
+    "image": "https://images.unsplash.com/photo-1541432901042-2d8bd64b4a9b?w=400&auto=format&fit=crop&q=70"
+  },
+  {
+    "id": "dest-33",
+    "year": "2041",
+    "heroImg": "https://images.unsplash.com/photo-1541432901042-2d8bd64b4a9b?w=800&auto=format&fit=crop&q=80",
+    "flag": "🇺🇿",
+    "countryName": "Uzbekistan",
+    "tagline": "The Ancient Silk Road",
+    "badges": [
+      {
+        "text": "Apr–May",
+        "className": "badge gold"
+      }
+    ],
+    "meta": [
+      {
+        "label": "Currency",
+        "val": "TBD"
+      },
+      {
+        "label": "Visa",
+        "val": "TBD"
+      },
+      {
+        "label": "Cost",
+        "val": "TBD"
+      }
+    ],
+    "contentHtml": "\n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">🌟</span> Uzbekistan — In Extreme Detail\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <h3 class=\"content-h3\">Key Highlights</h3>\n        <ul class=\"content-list\">\n          <li>Registan Square (Samarkand)</li><li>Bukhara Old City</li><li>Khiva Ichan Kala</li><li>Tashkent Metro</li>\n        </ul>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">🍖</span> Uzbekistan Food — A Religion\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"food-tags\">\n          <span class=\"food-tag\">Plov</span><span class=\"food-tag\">Shashlik</span><span class=\"food-tag\">Samarkand Bread</span><span class=\"food-tag\">Green Tea</span>\n        </div>\n        <p class=\"content-p\">Discover the unique flavors that define Uzbekistan. From street food to fine dining, the culinary scene here is a journey of its own.</p>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">💰</span> Complete Budget Guide — Uzbekistan\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"airport-board\">\n          <div class=\"airport-row\"><span>Category</span><span>Estimate</span></div>\n          <div class=\"airport-row\"><span>Flight from India</span><span>₹35k-50k</span></div>\n          <div class=\"airport-row\"><span>Daily Budget</span><span>₹3k-6k</span></div>\n        </div>\n        <p class=\"content-p\"><strong>Note:</strong> Use the Afrosiyob high-speed train between major cities.</p>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">⚠️</span> Safety Guide & Cultural Tips\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"tip-box\">\n          <p>Safe. Locals are incredibly helpful and curious about visitors.</p>\n        </div>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">💚</span> Why Uzbekistan Will Change You\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          <p class=\"content-p\">The heart of the Silk Road. The blue mosaics and turquoise domes are hypnotic.</p>\n        </div>\n      </div>\n    </div>\n  ",
+    "image": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=400&auto=format&fit=crop&q=70"
+  },
+  {
+    "id": "dest-34",
+    "year": "2041",
+    "heroImg": "https://images.unsplash.com/photo-1533105079780-92b9be482077?w=800&auto=format&fit=crop&q=80",
+    "flag": "🇯🇴",
+    "countryName": "Jordan",
+    "tagline": "Desert Wonders & Lost Cities",
+    "badges": [
+      {
+        "text": "Mar–May",
+        "className": "badge gold"
+      }
+    ],
+    "meta": [
+      {
+        "label": "Currency",
+        "val": "TBD"
+      },
+      {
+        "label": "Visa",
+        "val": "TBD"
+      },
+      {
+        "label": "Cost",
+        "val": "TBD"
+      }
+    ],
+    "contentHtml": "\n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">🌟</span> Jordan — In Extreme Detail\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <h3 class=\"content-h3\">Key Highlights</h3>\n        <ul class=\"content-list\">\n          <li>Petra (The Treasury)</li><li>Wadi Rum Desert</li><li>Dead Sea Floating</li><li>Amman Citadel</li>\n        </ul>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">🍖</span> Jordan Food — A Religion\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"food-tags\">\n          <span class=\"food-tag\">Mansaf</span><span class=\"food-tag\">Falafel</span><span class=\"food-tag\">Hummus</span><span class=\"food-tag\">Kunafa</span>\n        </div>\n        <p class=\"content-p\">Discover the unique flavors that define Jordan. From street food to fine dining, the culinary scene here is a journey of its own.</p>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">💰</span> Complete Budget Guide — Jordan\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"airport-board\">\n          <div class=\"airport-row\"><span>Category</span><span>Estimate</span></div>\n          <div class=\"airport-row\"><span>Flight from India</span><span>₹45k-65k</span></div>\n          <div class=\"airport-row\"><span>Daily Budget</span><span>₹7k-12k</span></div>\n        </div>\n        <p class=\"content-p\"><strong>Note:</strong> The Jordan Pass includes visa fees and Petra entry.</p>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">⚠️</span> Safety Guide & Cultural Tips\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"tip-box\">\n          <p>Safe and very hospitable. Jordanians will often invite you for tea.</p>\n        </div>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">💚</span> Why Jordan Will Change You\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          <p class=\"content-p\">Mars on Earth. Wadi Rum and the pink sands of Petra feel like a different dimension.</p>\n        </div>\n      </div>\n    </div>\n  ",
+    "image": "https://images.unsplash.com/photo-1533105079780-92b9be482077?w=400&auto=format&fit=crop&q=70"
+  },
+  {
+    "id": "dest-35",
+    "year": "2042",
+    "heroImg": "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=800&auto=format&fit=crop&q=80",
+    "flag": "🇰🇪",
+    "countryName": "Kenya",
+    "tagline": "The Great Migration",
+    "badges": [
+      {
+        "text": "Jul–Oct",
+        "className": "badge gold"
+      }
+    ],
+    "meta": [
+      {
+        "label": "Currency",
+        "val": "TBD"
+      },
+      {
+        "label": "Visa",
+        "val": "TBD"
+      },
+      {
+        "label": "Cost",
+        "val": "TBD"
+      }
+    ],
+    "contentHtml": "\n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">🌟</span> Kenya — In Extreme Detail\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <h3 class=\"content-h3\">Key Highlights</h3>\n        <ul class=\"content-list\">\n          <li>Top landmarks in Kenya</li><li>Local cultural experiences</li><li>Hidden gems and nature</li>\n        </ul>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">🍖</span> Kenya Food — A Religion\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"food-tags\">\n          <span class=\"food-tag\">Authentic Kenya cuisine</span><span class=\"food-tag\">Must-try street food</span><span class=\"food-tag\">Traditional drinks</span>\n        </div>\n        <p class=\"content-p\">Discover the unique flavors that define Kenya. From street food to fine dining, the culinary scene here is a journey of its own.</p>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">💰</span> Complete Budget Guide — Kenya\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"airport-board\">\n          <div class=\"airport-row\"><span>Category</span><span>Estimate</span></div>\n          <div class=\"airport-row\"><span>Flight from India</span><span>₹40k-90k</span></div>\n          <div class=\"airport-row\"><span>Daily Budget</span><span>₹5k-10k</span></div>\n        </div>\n        <p class=\"content-p\"><strong>Note:</strong> Check seasonal flight deals for best value.</p>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">⚠️</span> Safety Guide & Cultural Tips\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"tip-box\">\n          <p>Generally safe. Follow local advice and respect traditions in Kenya.</p>\n        </div>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">💚</span> Why Kenya Will Change You\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          <p class=\"content-p\">Kenya offers a unique perspective on life that will broaden your horizons.</p>\n        </div>\n      </div>\n    </div>\n  ",
+    "image": "https://images.unsplash.com/photo-1483729558449-99ef09a8c325?w=400&auto=format&fit=crop&q=70"
+  },
+  {
+    "id": "dest-36",
+    "year": "2042",
+    "heroImg": "https://images.unsplash.com/photo-1528360983277-13d401cdc186?w=800&auto=format&fit=crop&q=80",
+    "flag": "🇹🇿",
+    "countryName": "Tanzania",
+    "tagline": "Serengeti & Kilimanjaro",
+    "badges": [
+      {
+        "text": "Jun–Oct",
+        "className": "badge gold"
+      }
+    ],
+    "meta": [
+      {
+        "label": "Currency",
+        "val": "TBD"
+      },
+      {
+        "label": "Visa",
+        "val": "TBD"
+      },
+      {
+        "label": "Cost",
+        "val": "TBD"
+      }
+    ],
+    "contentHtml": "\n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">🌟</span> Tanzania — In Extreme Detail\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <h3 class=\"content-h3\">Key Highlights</h3>\n        <ul class=\"content-list\">\n          <li>Top landmarks in Tanzania</li><li>Local cultural experiences</li><li>Hidden gems and nature</li>\n        </ul>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">🍖</span> Tanzania Food — A Religion\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"food-tags\">\n          <span class=\"food-tag\">Authentic Tanzania cuisine</span><span class=\"food-tag\">Must-try street food</span><span class=\"food-tag\">Traditional drinks</span>\n        </div>\n        <p class=\"content-p\">Discover the unique flavors that define Tanzania. From street food to fine dining, the culinary scene here is a journey of its own.</p>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">💰</span> Complete Budget Guide — Tanzania\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"airport-board\">\n          <div class=\"airport-row\"><span>Category</span><span>Estimate</span></div>\n          <div class=\"airport-row\"><span>Flight from India</span><span>₹40k-90k</span></div>\n          <div class=\"airport-row\"><span>Daily Budget</span><span>₹5k-10k</span></div>\n        </div>\n        <p class=\"content-p\"><strong>Note:</strong> Check seasonal flight deals for best value.</p>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">⚠️</span> Safety Guide & Cultural Tips\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"tip-box\">\n          <p>Generally safe. Follow local advice and respect traditions in Tanzania.</p>\n        </div>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">💚</span> Why Tanzania Will Change You\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          <p class=\"content-p\">Tanzania offers a unique perspective on life that will broaden your horizons.</p>\n        </div>\n      </div>\n    </div>\n  ",
+    "image": "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=400&auto=format&fit=crop&q=70"
+  },
+  {
+    "id": "dest-37",
+    "year": "2043",
+    "heroImg": "https://source.unsplash.com/800x600/?Vietnamrevisit",
+    "flag": "🇻🇳",
+    "countryName": "Vietnam revisit",
+    "tagline": "Adventure awaits",
+    "badges": [
+      {
+        "text": "TBD",
+        "className": "badge gold"
+      }
+    ],
+    "meta": [
+      {
+        "label": "Currency",
+        "val": "TBD"
+      },
+      {
+        "label": "Visa",
+        "val": "TBD"
+      },
+      {
+        "label": "Cost",
+        "val": "TBD"
+      }
+    ],
+    "contentHtml": "\n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">🌟</span> Vietnam — In Extreme Detail\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <h3 class=\"content-h3\">Key Highlights</h3>\n        <ul class=\"content-list\">\n          <li>Ha Long Bay</li><li>Hoi An Old Town</li><li>Sapa Rice Fields</li><li>Cu Chi Tunnels</li>\n        </ul>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">🍖</span> Vietnam Food — A Religion\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"food-tags\">\n          <span class=\"food-tag\">Pho</span><span class=\"food-tag\">Banh Mi</span><span class=\"food-tag\">Egg Coffee</span><span class=\"food-tag\">Bun Cha</span>\n        </div>\n        <p class=\"content-p\">Discover the unique flavors that define Vietnam. From street food to fine dining, the culinary scene here is a journey of its own.</p>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">💰</span> Complete Budget Guide — Vietnam\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"airport-board\">\n          <div class=\"airport-row\"><span>Category</span><span>Estimate</span></div>\n          <div class=\"airport-row\"><span>Flight from India</span><span>₹25k-40k</span></div>\n          <div class=\"airport-row\"><span>Daily Budget</span><span>₹2k-4k</span></div>\n        </div>\n        <p class=\"content-p\"><strong>Note:</strong> Use Grab for bike taxis in cities; it's cheap and efficient.</p>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">⚠️</span> Safety Guide & Cultural Tips\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"tip-box\">\n          <p>Safe. Cross the road slowly and steadily; motorbikes will move around you.</p>\n        </div>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">💚</span> Why Vietnam Will Change You\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          <p class=\"content-p\">Breathtaking landscapes and a culture that celebrates life in the streets.</p>\n        </div>\n      </div>\n    </div>\n  ",
+    "image": "https://source.unsplash.com/800x600/?Vietnamrevisit"
+  },
+  {
+    "id": "dest-38",
+    "year": "2043",
+    "heroImg": "https://source.unsplash.com/800x600/?Moroccorevisit",
+    "flag": "🇪🇸",
+    "countryName": "Morocco revisit",
+    "tagline": "Adventure awaits",
+    "badges": [
+      {
+        "text": "TBD",
+        "className": "badge gold"
+      }
+    ],
+    "meta": [
+      {
+        "label": "Currency",
+        "val": "TBD"
+      },
+      {
+        "label": "Visa",
+        "val": "TBD"
+      },
+      {
+        "label": "Cost",
+        "val": "TBD"
+      }
+    ],
+    "contentHtml": "\n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">🌟</span> Morocco — In Extreme Detail\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <h3 class=\"content-h3\">Key Highlights</h3>\n        <ul class=\"content-list\">\n          <li>Top landmarks in Morocco</li><li>Local cultural experiences</li><li>Hidden gems and nature</li>\n        </ul>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">🍖</span> Morocco Food — A Religion\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"food-tags\">\n          <span class=\"food-tag\">Authentic Morocco cuisine</span><span class=\"food-tag\">Must-try street food</span><span class=\"food-tag\">Traditional drinks</span>\n        </div>\n        <p class=\"content-p\">Discover the unique flavors that define Morocco. From street food to fine dining, the culinary scene here is a journey of its own.</p>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">💰</span> Complete Budget Guide — Morocco\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"airport-board\">\n          <div class=\"airport-row\"><span>Category</span><span>Estimate</span></div>\n          <div class=\"airport-row\"><span>Flight from India</span><span>₹40k-90k</span></div>\n          <div class=\"airport-row\"><span>Daily Budget</span><span>₹5k-10k</span></div>\n        </div>\n        <p class=\"content-p\"><strong>Note:</strong> Check seasonal flight deals for best value.</p>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">⚠️</span> Safety Guide & Cultural Tips\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          \n        <div class=\"tip-box\">\n          <p>Generally safe. Follow local advice and respect traditions in Morocco.</p>\n        </div>\n      \n        </div>\n      </div>\n    </div>\n  \n    <div class=\"accordion-section\">\n      <button aria-expanded=\"false\" class=\"acc-toggle\">\n        <span class=\"acc-toggle-label\">\n          <span class=\"acc-icon\">💚</span> Why Morocco Will Change You\n        </span>\n        <span class=\"acc-arrow\">▼</span>\n      </button>\n      <div class=\"acc-body\">\n        <div class=\"acc-content\">\n          <p class=\"content-p\">Morocco offers a unique perspective on life that will broaden your horizons.</p>\n        </div>\n      </div>\n    </div>\n  ",
+    "image": "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=400&auto=format&fit=crop&q=70"
+  }
+]
